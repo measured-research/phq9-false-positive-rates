@@ -1,0 +1,32 @@
+{
+  "title": "False-positive rates of PHQ-9 responder rules: analysis code and results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "language": "eng",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University School of Medicine",
+      "orcid": "0000-0001-7274-9430"
+    }
+  ],
+  "description": "<p>Analysis code and results for version 2 of the preprint \"Treatment Response or Measurement Error? Certified False-Positive Limits for PHQ-9 Responder Criteria\". Eleven item response models were fitted to public NHANES data (41,714 US adults, 2005 to 2023) to calculate how often responder rules for the nine-item depression questionnaire PHQ-9 are met when nothing about the patient has changed. A program in R verifies 44 of the certified limits. The NHANES files are not redistributed; a script downloads them from the CDC.</p><p>Licenses: code, MIT License; result files (folders out and numbers), Creative Commons Attribution 4.0 International (CC BY 4.0). The software that calculated the certified limits is separate and is not included.</p>",
+  "keywords": [
+    "PHQ-9",
+    "depression",
+    "responder analysis",
+    "false-positive rate",
+    "measurement error",
+    "item response theory",
+    "NHANES"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.12.27.26371553",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
