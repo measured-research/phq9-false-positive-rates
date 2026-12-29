@@ -1,0 +1,1166 @@
+scale,model,quantity,expected_score,value,definition
+PHQ-9,observed,SD,,4.1391,
+PHQ-9,observed,alpha,,0.8396,
+PHQ-9,observed,"MDC95, Wang formula",,4.5956,1.96 sqrt(2) SD sqrt(1 - alpha)
+PHQ-9,A,SD,,4.1639,
+PHQ-9,A,alpha,,0.8404,
+PHQ-9,A,"MDC95, Wang formula",,4.6107,
+PHQ-9,A,"MDC95, model error variance averaged over adults",,4.3848,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,change of 6 or more either way (%),all adults,3.1902,
+PHQ-9,A,change of 6 or more either way (%),expected score 10 or more,14.6854,
+PHQ-9,A,MDC95 by expected score,1,2.8734,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",1,2.2412,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",1,3.4528,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),1,0.1786,
+PHQ-9,A,MDC95 by expected score,2,3.9489,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",2,3.5623,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",2,4.3394,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),2,0.9767,
+PHQ-9,A,MDC95 by expected score,3,4.7144,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",3,4.4178,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",3,5.0145,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),3,2.4568,
+PHQ-9,A,MDC95 by expected score,4,5.3101,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",4,5.0751,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",4,5.5459,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),4,4.2981,
+PHQ-9,A,MDC95 by expected score,5,5.7825,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",5,5.5935,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",5,5.9718,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),5,6.1779,
+PHQ-9,A,MDC95 by expected score,6,6.1664,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",6,6.0103,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",6,6.3234,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),6,7.9362,
+PHQ-9,A,MDC95 by expected score,7,6.4888,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",7,6.3557,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",7,6.6237,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),7,9.5383,
+PHQ-9,A,MDC95 by expected score,8,6.7680,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",8,6.6517,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",8,6.8864,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),8,10.9953,
+PHQ-9,A,MDC95 by expected score,9,7.0132,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",9,6.9110,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",9,7.1170,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),9,12.3144,
+PHQ-9,A,MDC95 by expected score,10,7.2266,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",10,7.1385,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",10,7.3155,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),10,13.4848,
+PHQ-9,A,MDC95 by expected score,11,7.4066,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",11,7.3337,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",11,7.4791,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),11,14.4828,
+PHQ-9,A,MDC95 by expected score,12,7.5499,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",12,7.4936,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",12,7.6045,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),12,15.2825,
+PHQ-9,A,MDC95 by expected score,13,7.6534,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",13,7.6149,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",13,7.6888,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),13,15.8616,
+PHQ-9,A,MDC95 by expected score,14,7.7145,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",14,7.6949,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",14,7.7297,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),14,16.2038,
+PHQ-9,A,MDC95 by expected score,15,7.7311,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",15,7.7252,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",15,7.7335,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),15,16.2966,
+PHQ-9,A,MDC95 by expected score,16,7.7012,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",16,7.6732,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",16,7.7221,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),16,16.1291,
+PHQ-9,A,MDC95 by expected score,17,7.6228,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",17,7.5716,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",17,7.6653,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),17,15.6899,
+PHQ-9,A,MDC95 by expected score,18,7.4934,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",18,7.4179,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",18,7.5585,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),18,14.9679,
+PHQ-9,A,MDC95 by expected score,19,7.3106,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",19,7.2092,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",19,7.3994,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),19,13.9525,
+PHQ-9,A,MDC95 by expected score,20,7.0710,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",20,6.9417,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",20,7.1849,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),20,12.6353,
+PHQ-9,A,MDC95 by expected score,21,6.7702,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",21,6.6097,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",21,6.9111,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),21,11.0125,
+PHQ-9,A,MDC95 by expected score,22,6.4001,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",22,6.2017,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",22,6.5720,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),22,9.0874,
+PHQ-9,A,MDC95 by expected score,23,5.9456,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",23,5.6973,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",23,6.1552,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),23,6.8868,
+PHQ-9,A,MDC95 by expected score,24,5.3749,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",24,5.0472,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",24,5.6388,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),24,4.5080,
+PHQ-9,A,MDC95 by expected score,25,4.6206,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,A,"MDC95 by expected score, 5th percentile of people",25,4.1476,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,"MDC95 by expected score, 95th percentile of people",25,4.9685,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,A,change of 6 or more either way (%),25,2.2349,
+PHQ-9,F2,SD,,4.1384,
+PHQ-9,F2,alpha,,0.8381,
+PHQ-9,F2,"MDC95, Wang formula",,4.6154,
+PHQ-9,F2,"MDC95, model error variance averaged over adults",,4.2236,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,change of 6 or more either way (%),all adults,2.7823,
+PHQ-9,F2,change of 6 or more either way (%),expected score 10 or more,13.1409,
+PHQ-9,F2,MDC95 by expected score,1,2.8125,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",1,2.2042,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",1,3.3707,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),1,0.1485,
+PHQ-9,F2,MDC95 by expected score,2,3.8202,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",2,3.4163,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",2,4.2311,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),2,0.7869,
+PHQ-9,F2,MDC95 by expected score,3,4.5354,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",3,4.1811,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",3,4.8621,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),3,1.9854,
+PHQ-9,F2,MDC95 by expected score,4,5.1042,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",4,4.8174,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",4,5.3599,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),4,3.5542,
+PHQ-9,F2,MDC95 by expected score,5,5.5597,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",5,5.3295,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",5,5.7731,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),5,5.2228,
+PHQ-9,F2,MDC95 by expected score,6,5.9330,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",6,5.7272,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",6,6.1180,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),6,6.8321,
+PHQ-9,F2,MDC95 by expected score,7,6.2482,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",7,6.0589,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",7,6.4109,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),7,8.3286,
+PHQ-9,F2,MDC95 by expected score,8,6.5196,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",8,6.3276,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",8,6.6763,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),8,9.6965,
+PHQ-9,F2,MDC95 by expected score,9,6.7528,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",9,6.5117,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",9,6.9213,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),9,10.9173,
+PHQ-9,F2,MDC95 by expected score,10,6.9515,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",10,6.6403,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",10,7.1354,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),10,11.9827,
+PHQ-9,F2,MDC95 by expected score,11,7.1167,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",11,6.7381,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",11,7.3107,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),11,12.8815,
+PHQ-9,F2,MDC95 by expected score,12,7.2468,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",12,6.8126,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",12,7.4433,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),12,13.5953,
+PHQ-9,F2,MDC95 by expected score,13,7.3434,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",13,6.8822,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",13,7.5318,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),13,14.1290,
+PHQ-9,F2,MDC95 by expected score,14,7.4030,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",14,6.9446,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",14,7.5768,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),14,14.4597,
+PHQ-9,F2,MDC95 by expected score,15,7.4236,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",15,6.9854,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",15,7.5839,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),15,14.5759,
+PHQ-9,F2,MDC95 by expected score,16,7.3998,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",16,6.9910,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",16,7.5591,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),16,14.4463,
+PHQ-9,F2,MDC95 by expected score,17,7.3325,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",17,6.9631,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",17,7.4906,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),17,14.0759,
+PHQ-9,F2,MDC95 by expected score,18,7.2175,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",18,6.8910,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",18,7.3777,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),18,13.4432,
+PHQ-9,F2,MDC95 by expected score,19,7.0516,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",19,6.7657,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",19,7.2161,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),19,12.5357,
+PHQ-9,F2,MDC95 by expected score,20,6.8316,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",20,6.5705,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",20,7.0051,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),20,11.3468,
+PHQ-9,F2,MDC95 by expected score,21,6.5540,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",21,6.3034,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",21,6.7395,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),21,9.8804,
+PHQ-9,F2,MDC95 by expected score,22,6.2103,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",22,5.9557,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",22,6.4169,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),22,8.1385,
+PHQ-9,F2,MDC95 by expected score,23,5.7871,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",23,5.5089,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",23,6.0304,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),23,6.1553,
+PHQ-9,F2,MDC95 by expected score,24,5.2459,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",24,4.9178,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",24,5.5216,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),24,3.9919,
+PHQ-9,F2,MDC95 by expected score,25,4.5276,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,F2,"MDC95 by expected score, 5th percentile of people",25,4.0832,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,"MDC95 by expected score, 95th percentile of people",25,4.8597,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,F2,change of 6 or more either way (%),25,1.9483,
+PHQ-9,TL,SD,,4.1461,
+PHQ-9,TL,alpha,,0.8387,
+PHQ-9,TL,"MDC95, Wang formula",,4.6150,
+PHQ-9,TL,"MDC95, model error variance averaged over adults",,4.1721,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,change of 6 or more either way (%),all adults,2.6826,
+PHQ-9,TL,change of 6 or more either way (%),expected score 10 or more,13.1007,
+PHQ-9,TL,MDC95 by expected score,1,2.7813,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",1,2.1849,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",1,3.3610,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),1,0.1383,
+PHQ-9,TL,MDC95 by expected score,2,3.7463,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",2,3.2756,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",2,4.2304,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),2,0.7097,
+PHQ-9,TL,MDC95 by expected score,3,4.4439,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",3,3.9491,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",3,4.8606,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),3,1.7966,
+PHQ-9,TL,MDC95 by expected score,4,5.0180,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",4,4.5467,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",4,5.3483,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),4,3.2860,
+PHQ-9,TL,MDC95 by expected score,5,5.4810,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",5,5.0333,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",5,5.7505,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),5,4.9162,
+PHQ-9,TL,MDC95 by expected score,6,5.8607,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",6,5.4279,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",6,6.0997,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),6,6.5127,
+PHQ-9,TL,MDC95 by expected score,7,6.1804,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",7,5.7406,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",7,6.4139,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),7,8.0037,
+PHQ-9,TL,MDC95 by expected score,8,6.4557,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",8,5.9785,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",8,6.7025,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),8,9.3707,
+PHQ-9,TL,MDC95 by expected score,9,6.6939,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",9,6.1593,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",9,6.9627,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),9,10.6031,
+PHQ-9,TL,MDC95 by expected score,10,6.8992,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",10,6.3005,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",10,7.1873,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),10,11.6932,
+PHQ-9,TL,MDC95 by expected score,11,7.0746,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",11,6.4243,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",11,7.3723,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),11,12.6404,
+PHQ-9,TL,MDC95 by expected score,12,7.2199,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",12,6.5563,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",12,7.5147,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),12,13.4352,
+PHQ-9,TL,MDC95 by expected score,13,7.3328,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",13,6.6868,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",13,7.6131,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),13,14.0597,
+PHQ-9,TL,MDC95 by expected score,14,7.4090,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",14,6.8032,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",14,7.6673,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),14,14.4854,
+PHQ-9,TL,MDC95 by expected score,15,7.4444,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",15,6.8958,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",15,7.6810,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),15,14.6878,
+PHQ-9,TL,MDC95 by expected score,16,7.4347,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",16,6.9449,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",16,7.6595,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),16,14.6397,
+PHQ-9,TL,MDC95 by expected score,17,7.3808,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",17,6.9543,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",17,7.5956,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),17,14.3464,
+PHQ-9,TL,MDC95 by expected score,18,7.2741,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",18,6.8976,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",18,7.4861,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),18,13.7600,
+PHQ-9,TL,MDC95 by expected score,19,7.1172,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",19,6.7910,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",19,7.3275,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),19,12.8991,
+PHQ-9,TL,MDC95 by expected score,20,6.9026,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",20,6.6054,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",20,7.1215,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),20,11.7323,
+PHQ-9,TL,MDC95 by expected score,21,6.6281,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",21,6.3448,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",21,6.8610,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),21,10.2691,
+PHQ-9,TL,MDC95 by expected score,22,6.2842,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",22,5.9957,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",22,6.5438,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),22,8.5047,
+PHQ-9,TL,MDC95 by expected score,23,5.8574,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",23,5.5589,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",23,6.1375,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),23,6.4725,
+PHQ-9,TL,MDC95 by expected score,24,5.3109,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",24,4.9692,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",24,5.6269,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),24,4.2437,
+PHQ-9,TL,MDC95 by expected score,25,4.5810,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,TL,"MDC95 by expected score, 5th percentile of people",25,4.1275,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,"MDC95 by expected score, 95th percentile of people",25,4.9420,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,TL,change of 6 or more either way (%),25,2.1065,
+PHQ-9,BF,SD,,4.1463,
+PHQ-9,BF,alpha,,0.8391,
+PHQ-9,BF,"MDC95, Wang formula",,4.6095,
+PHQ-9,BF,"MDC95, model error variance averaged over adults",,4.0959,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,change of 6 or more either way (%),all adults,2.4814,
+PHQ-9,BF,change of 6 or more either way (%),expected score 10 or more,12.0420,
+PHQ-9,BF,MDC95 by expected score,1,2.7600,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",1,2.1754,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",1,3.3322,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),1,0.1252,
+PHQ-9,BF,MDC95 by expected score,2,3.6968,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",2,3.2200,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",2,4.1728,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),2,0.6414,
+PHQ-9,BF,MDC95 by expected score,3,4.3824,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",3,3.9231,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",3,4.8040,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),3,1.6436,
+PHQ-9,BF,MDC95 by expected score,4,4.9402,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",4,4.5354,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",4,5.3084,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),4,3.0232,
+PHQ-9,BF,MDC95 by expected score,5,5.3899,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",5,5.0102,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",5,5.7271,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),5,4.5494,
+PHQ-9,BF,MDC95 by expected score,6,5.7591,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",6,5.3768,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",6,6.0729,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),6,6.0553,
+PHQ-9,BF,MDC95 by expected score,7,6.0706,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",7,5.6532,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",7,6.3655,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),7,7.4734,
+PHQ-9,BF,MDC95 by expected score,8,6.3352,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",8,5.8696,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",8,6.6205,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),8,8.7639,
+PHQ-9,BF,MDC95 by expected score,9,6.5593,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",9,6.0240,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",9,6.8504,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),9,9.9058,
+PHQ-9,BF,MDC95 by expected score,10,6.7508,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",10,6.1593,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",10,7.0624,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),10,10.9100,
+PHQ-9,BF,MDC95 by expected score,11,6.9050,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",11,6.2677,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",11,7.2456,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),11,11.7327,
+PHQ-9,BF,MDC95 by expected score,12,7.0361,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",12,6.3781,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",12,7.3919,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),12,12.4411,
+PHQ-9,BF,MDC95 by expected score,13,7.1290,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",13,6.4649,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",13,7.4968,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),13,12.9469,
+PHQ-9,BF,MDC95 by expected score,14,7.1884,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",14,6.5246,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",14,7.5618,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),14,13.2731,
+PHQ-9,BF,MDC95 by expected score,15,7.2201,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",15,6.5890,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",15,7.5849,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),15,13.4492,
+PHQ-9,BF,MDC95 by expected score,16,7.2003,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",16,6.5802,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",16,7.5602,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),16,13.3417,
+PHQ-9,BF,MDC95 by expected score,17,7.1477,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",17,6.5696,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",17,7.4941,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),17,13.0562,
+PHQ-9,BF,MDC95 by expected score,18,7.0413,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",18,6.4902,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",18,7.3868,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),18,12.4764,
+PHQ-9,BF,MDC95 by expected score,19,6.8897,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",19,6.3881,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",19,7.2261,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),19,11.6575,
+PHQ-9,BF,MDC95 by expected score,20,6.6786,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",20,6.1955,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",20,7.0324,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),20,10.5352,
+PHQ-9,BF,MDC95 by expected score,21,6.4055,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",21,5.9110,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",21,6.7849,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),21,9.1268,
+PHQ-9,BF,MDC95 by expected score,22,6.0663,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",22,5.5373,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",22,6.4679,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),22,7.4678,
+PHQ-9,BF,MDC95 by expected score,23,5.6329,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",23,5.0811,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",23,6.0735,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),23,5.5391,
+PHQ-9,BF,MDC95 by expected score,24,5.1040,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",24,4.5099,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",24,5.5691,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),24,3.5573,
+PHQ-9,BF,MDC95 by expected score,25,4.4059,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,BF,"MDC95 by expected score, 5th percentile of people",25,3.8461,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,"MDC95 by expected score, 95th percentile of people",25,4.8701,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,BF,change of 6 or more either way (%),25,1.7007,
+PHQ-9,RS,SD,,4.2063,
+PHQ-9,RS,alpha,,0.8467,
+PHQ-9,RS,"MDC95, Wang formula",,4.5654,
+PHQ-9,RS,"MDC95, model error variance averaged over adults",,4.3313,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,change of 6 or more either way (%),all adults,3.1500,
+PHQ-9,RS,change of 6 or more either way (%),expected score 10 or more,16.4196,
+PHQ-9,RS,MDC95 by expected score,1,2.8460,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",1,2.0360,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",1,3.8041,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),1,0.2279,
+PHQ-9,RS,MDC95 by expected score,2,3.8675,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",2,2.7915,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",2,5.0138,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),2,1.0514,
+PHQ-9,RS,MDC95 by expected score,3,4.6167,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",3,3.3086,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",3,5.9544,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),3,2.4748,
+PHQ-9,RS,MDC95 by expected score,4,5.1778,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",4,3.5825,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",4,6.7046,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),4,4.1351,
+PHQ-9,RS,MDC95 by expected score,5,5.5869,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",5,3.6010,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",5,7.3123,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),5,5.6922,
+PHQ-9,RS,MDC95 by expected score,6,5.9058,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",6,3.4293,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",6,7.8223,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),6,7.0923,
+PHQ-9,RS,MDC95 by expected score,7,6.2078,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",7,3.2001,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",7,8.2568,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),7,8.4931,
+PHQ-9,RS,MDC95 by expected score,8,6.5848,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",8,3.3234,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",8,8.6404,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),8,10.2157,
+PHQ-9,RS,MDC95 by expected score,9,7.0130,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",9,4.0537,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",9,8.9690,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),9,12.2182,
+PHQ-9,RS,MDC95 by expected score,10,7.4065,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",10,4.8282,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",10,9.2319,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),10,14.1621,
+PHQ-9,RS,MDC95 by expected score,11,7.6960,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",11,5.2999,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",11,9.4309,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),11,15.6888,
+PHQ-9,RS,MDC95 by expected score,12,7.9190,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",12,5.6564,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",12,9.5691,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),12,16.9031,
+PHQ-9,RS,MDC95 by expected score,13,8.0786,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",13,5.9340,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",13,9.6385,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),13,17.7918,
+PHQ-9,RS,MDC95 by expected score,14,8.1848,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",14,6.1512,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",14,9.6532,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),14,18.3986,
+PHQ-9,RS,MDC95 by expected score,15,8.2402,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",15,6.3238,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",15,9.6163,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),15,18.7312,
+PHQ-9,RS,MDC95 by expected score,16,8.2487,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",16,6.4761,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",16,9.5216,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),16,18.8139,
+PHQ-9,RS,MDC95 by expected score,17,8.1981,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",17,6.5761,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",17,9.3791,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),17,18.5706,
+PHQ-9,RS,MDC95 by expected score,18,8.0970,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",18,6.6160,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",18,9.1848,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),18,18.0501,
+PHQ-9,RS,MDC95 by expected score,19,7.9323,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",19,6.5854,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",19,8.9350,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),19,17.1759,
+PHQ-9,RS,MDC95 by expected score,20,7.7067,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",20,6.4687,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",20,8.6359,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),20,15.9651,
+PHQ-9,RS,MDC95 by expected score,21,7.4201,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",21,6.3023,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",21,8.2927,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),21,14.4267,
+PHQ-9,RS,MDC95 by expected score,22,7.0522,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",22,6.0081,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",22,7.8723,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),22,12.4732,
+PHQ-9,RS,MDC95 by expected score,23,6.5870,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",23,5.6050,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",23,7.3688,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),23,10.0921,
+PHQ-9,RS,MDC95 by expected score,24,6.0037,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",24,5.1334,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",24,6.7341,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),24,7.3800,
+PHQ-9,RS,MDC95 by expected score,25,5.1866,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RS,"MDC95 by expected score, 5th percentile of people",25,4.3953,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,"MDC95 by expected score, 95th percentile of people",25,5.9177,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RS,change of 6 or more either way (%),25,4.3456,
+PHQ-9,RT,SD,,4.1703,
+PHQ-9,RT,alpha,,0.8430,
+PHQ-9,RT,"MDC95, Wang formula",,4.5805,
+PHQ-9,RT,"MDC95, model error variance averaged over adults",,4.1390,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,change of 6 or more either way (%),all adults,2.7144,
+PHQ-9,RT,change of 6 or more either way (%),expected score 10 or more,14.7629,
+PHQ-9,RT,MDC95 by expected score,1,2.7951,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",1,2.0228,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",1,3.7323,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),1,0.2056,
+PHQ-9,RT,MDC95 by expected score,2,3.6763,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",2,2.4807,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",2,4.8709,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),2,0.8282,
+PHQ-9,RT,MDC95 by expected score,3,4.3621,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",3,3.0059,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",3,5.7542,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),3,1.9102,
+PHQ-9,RT,MDC95 by expected score,4,4.9220,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",4,3.4743,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",4,6.4638,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),4,3.2996,
+PHQ-9,RT,MDC95 by expected score,5,5.3287,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",5,3.5478,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",5,7.0458,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),5,4.6830,
+PHQ-9,RT,MDC95 by expected score,6,5.6337,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",6,3.3893,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",6,7.5330,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),6,5.9323,
+PHQ-9,RT,MDC95 by expected score,7,5.9250,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",7,3.1866,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",7,7.9537,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),7,7.2140,
+PHQ-9,RT,MDC95 by expected score,8,6.2777,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",8,3.3652,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",8,8.3322,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),8,8.7467,
+PHQ-9,RT,MDC95 by expected score,9,6.6678,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",9,3.9873,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",9,8.6622,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),9,10.4917,
+PHQ-9,RT,MDC95 by expected score,10,7.0224,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",10,4.5666,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",10,8.9323,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),10,12.1818,
+PHQ-9,RT,MDC95 by expected score,11,7.3082,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",11,5.0073,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",11,9.1375,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),11,13.6375,
+PHQ-9,RT,MDC95 by expected score,12,7.5378,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",12,5.3344,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",12,9.2766,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),12,14.8539,
+PHQ-9,RT,MDC95 by expected score,13,7.7191,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",13,5.6020,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",13,9.3648,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),13,15.8450,
+PHQ-9,RT,MDC95 by expected score,14,7.8350,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",14,5.7978,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",14,9.3952,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),14,16.4970,
+PHQ-9,RT,MDC95 by expected score,15,7.9203,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",15,5.9652,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",15,9.3905,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),15,16.9901,
+PHQ-9,RT,MDC95 by expected score,16,7.9447,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",16,6.1261,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",16,9.2963,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),16,17.1609,
+PHQ-9,RT,MDC95 by expected score,17,7.9306,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",17,6.2526,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",17,9.1888,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),17,17.1226,
+PHQ-9,RT,MDC95 by expected score,18,7.8481,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",18,6.2890,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",18,9.0003,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),18,16.7030,
+PHQ-9,RT,MDC95 by expected score,19,7.7203,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",19,6.3335,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",19,8.8064,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),19,16.0371,
+PHQ-9,RT,MDC95 by expected score,20,7.5249,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",20,6.2520,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",20,8.5405,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),20,14.9938,
+PHQ-9,RT,MDC95 by expected score,21,7.2611,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",21,6.0692,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",21,8.2187,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),21,13.5837,
+PHQ-9,RT,MDC95 by expected score,22,6.9300,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",22,5.8294,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",22,7.8340,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),22,11.8395,
+PHQ-9,RT,MDC95 by expected score,23,6.4892,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",23,5.4697,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",23,7.3437,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),23,9.5977,
+PHQ-9,RT,MDC95 by expected score,24,5.9082,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",24,4.9610,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",24,6.6770,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),24,6.9309,
+PHQ-9,RT,MDC95 by expected score,25,5.1343,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RT,"MDC95 by expected score, 5th percentile of people",25,4.3038,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,"MDC95 by expected score, 95th percentile of people",25,5.8812,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RT,change of 6 or more either way (%),25,4.1247,
+PHQ-9,RB,SD,,4.1721,
+PHQ-9,RB,alpha,,0.8432,
+PHQ-9,RB,"MDC95, Wang formula",,4.5796,
+PHQ-9,RB,"MDC95, model error variance averaged over adults",,4.0494,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,change of 6 or more either way (%),all adults,2.4933,
+PHQ-9,RB,change of 6 or more either way (%),expected score 10 or more,13.5395,
+PHQ-9,RB,MDC95 by expected score,1,2.7745,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",1,2.0175,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",1,3.6943,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),1,0.1883,
+PHQ-9,RB,MDC95 by expected score,2,3.6196,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",2,2.4606,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",2,4.7986,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),2,0.7470,
+PHQ-9,RB,MDC95 by expected score,3,4.2920,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",3,3.0293,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",3,5.6497,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),3,1.7338,
+PHQ-9,RB,MDC95 by expected score,4,4.8173,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",4,3.3742,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",4,6.3248,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),4,2.9891,
+PHQ-9,RB,MDC95 by expected score,5,5.1953,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",5,3.4169,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",5,6.8618,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),5,4.2317,
+PHQ-9,RB,MDC95 by expected score,6,5.4990,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",6,3.2989,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",6,7.3248,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),6,5.4229,
+PHQ-9,RB,MDC95 by expected score,7,5.7951,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",7,3.1499,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",7,7.7335,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),7,6.6705,
+PHQ-9,RB,MDC95 by expected score,8,6.1228,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",8,3.2695,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",8,8.0747,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),8,8.0709,
+PHQ-9,RB,MDC95 by expected score,9,6.5049,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",9,3.8905,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",9,8.4046,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),9,9.7377,
+PHQ-9,RB,MDC95 by expected score,10,6.8359,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",10,4.5132,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",10,8.6680,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),10,11.2705,
+PHQ-9,RB,MDC95 by expected score,11,7.0929,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",11,4.9116,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",11,8.8511,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),11,12.5598,
+PHQ-9,RB,MDC95 by expected score,12,7.3034,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",12,5.1960,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",12,9.0075,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),12,13.6520,
+PHQ-9,RB,MDC95 by expected score,13,7.4690,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",13,5.4279,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",13,9.1046,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),13,14.5436,
+PHQ-9,RB,MDC95 by expected score,14,7.5764,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",14,5.6352,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",14,9.1416,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),14,15.1331,
+PHQ-9,RB,MDC95 by expected score,15,7.6627,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",15,5.7894,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",15,9.1654,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),15,15.6204,
+PHQ-9,RB,MDC95 by expected score,16,7.6860,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",16,5.9603,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",16,9.0681,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),16,15.7723,
+PHQ-9,RB,MDC95 by expected score,17,7.6659,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",17,6.0154,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",17,8.9868,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),17,15.6858,
+PHQ-9,RB,MDC95 by expected score,18,7.5797,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",18,6.0941,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",18,8.8237,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),18,15.2366,
+PHQ-9,RB,MDC95 by expected score,19,7.4570,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",19,6.0404,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",19,8.6165,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),19,14.5904,
+PHQ-9,RB,MDC95 by expected score,20,7.2614,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",20,5.9818,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",20,8.3283,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),20,13.5519,
+PHQ-9,RB,MDC95 by expected score,21,7.0101,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",21,5.8150,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",21,8.0294,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),21,12.2284,
+PHQ-9,RB,MDC95 by expected score,22,6.6389,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",22,5.5726,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",22,7.6344,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),22,10.3288,
+PHQ-9,RB,MDC95 by expected score,23,6.2276,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",23,5.2187,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",23,7.1603,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),23,8.3457,
+PHQ-9,RB,MDC95 by expected score,24,5.6684,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",24,4.7172,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",24,6.5313,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),24,5.9127,
+PHQ-9,RB,MDC95 by expected score,25,4.9515,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,RB,"MDC95 by expected score, 5th percentile of people",25,4.0996,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,"MDC95 by expected score, 95th percentile of people",25,5.7332,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,RB,change of 6 or more either way (%),25,3.4493,
+PHQ-9,H,SD,,4.1726,
+PHQ-9,H,alpha,,0.8423,
+PHQ-9,H,"MDC95, Wang formula",,4.5930,
+PHQ-9,H,"MDC95, model error variance averaged over adults",,4.3231,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,change of 6 or more either way (%),all adults,3.2344,
+PHQ-9,H,change of 6 or more either way (%),expected score 10 or more,16.7852,
+PHQ-9,H,MDC95 by expected score,1,2.6687,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",1,1.9586,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",1,3.5386,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),1,0.1129,
+PHQ-9,H,MDC95 by expected score,2,3.7679,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",2,2.9786,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",2,4.8373,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),2,0.8077,
+PHQ-9,H,MDC95 by expected score,3,4.5689,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",3,3.5740,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",3,5.8241,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),3,2.2509,
+PHQ-9,H,MDC95 by expected score,4,5.1787,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",4,3.8957,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",4,6.6082,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),4,4.0594,
+PHQ-9,H,MDC95 by expected score,5,5.6534,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",5,4.0364,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",5,7.2626,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),5,5.8717,
+PHQ-9,H,MDC95 by expected score,6,6.0435,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",6,4.0956,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",6,7.8110,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),6,7.5574,
+PHQ-9,H,MDC95 by expected score,7,6.4099,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",7,4.2112,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",7,8.2860,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),7,9.2375,
+PHQ-9,H,MDC95 by expected score,8,6.7814,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",8,4.5051,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",8,8.6901,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),8,11.0083,
+PHQ-9,H,MDC95 by expected score,9,7.1468,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",9,4.9683,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",9,9.0223,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),9,12.8295,
+PHQ-9,H,MDC95 by expected score,10,7.4798,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",10,5.4841,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",10,9.2905,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),10,14.5701,
+PHQ-9,H,MDC95 by expected score,11,7.7512,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",11,5.9398,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",11,9.4821,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),11,16.0475,
+PHQ-9,H,MDC95 by expected score,12,7.9603,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",12,6.3134,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",12,9.6050,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),12,17.2176,
+PHQ-9,H,MDC95 by expected score,13,8.1066,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",13,6.5936,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",13,9.6517,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),13,18.0562,
+PHQ-9,H,MDC95 by expected score,14,8.1905,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",14,6.7973,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",14,9.6420,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),14,18.5531,
+PHQ-9,H,MDC95 by expected score,15,8.2214,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",15,6.9488,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",15,9.5671,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),15,18.7594,
+PHQ-9,H,MDC95 by expected score,16,8.1892,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",16,7.0096,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",16,9.4304,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),16,18.6133,
+PHQ-9,H,MDC95 by expected score,17,8.1005,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",17,7.0157,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",17,9.2421,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),17,18.1531,
+PHQ-9,H,MDC95 by expected score,18,7.9759,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",18,6.9772,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",18,9.0070,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),18,17.4933,
+PHQ-9,H,MDC95 by expected score,19,7.7768,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",19,6.8379,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",19,8.7170,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),19,16.4170,
+PHQ-9,H,MDC95 by expected score,20,7.5276,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",20,6.6526,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",20,8.3918,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),20,15.0715,
+PHQ-9,H,MDC95 by expected score,21,7.2061,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",21,6.3745,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",21,8.0220,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),21,13.3354,
+PHQ-9,H,MDC95 by expected score,22,6.8165,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",22,5.9998,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",22,7.6209,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),22,11.2849,
+PHQ-9,H,MDC95 by expected score,23,6.3141,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",23,5.5230,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",23,7.1225,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),23,8.7594,
+PHQ-9,H,MDC95 by expected score,24,5.7006,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",24,4.9208,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",24,6.5266,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),24,6.0574,
+PHQ-9,H,MDC95 by expected score,25,4.8548,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,H,"MDC95 by expected score, 5th percentile of people",25,4.0367,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,"MDC95 by expected score, 95th percentile of people",25,5.6779,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,H,change of 6 or more either way (%),25,3.1674,
+PHQ-9,HZ,SD,,4.0959,
+PHQ-9,HZ,alpha,,0.8336,
+PHQ-9,HZ,"MDC95, Wang formula",,4.6306,
+PHQ-9,HZ,"MDC95, model error variance averaged over adults",,4.3554,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,change of 6 or more either way (%),all adults,3.3859,
+PHQ-9,HZ,change of 6 or more either way (%),expected score 10 or more,17.9232,
+PHQ-9,HZ,MDC95 by expected score,1,2.6219,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",1,1.9356,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",1,3.4299,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),1,0.0834,
+PHQ-9,HZ,MDC95 by expected score,2,3.6949,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",2,2.9337,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",2,4.7098,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),2,0.6921,
+PHQ-9,HZ,MDC95 by expected score,3,4.5368,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",3,3.5781,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",3,5.7274,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),3,2.1412,
+PHQ-9,HZ,MDC95 by expected score,4,5.1780,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",4,3.9235,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",4,6.5509,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),4,4.0352,
+PHQ-9,HZ,MDC95 by expected score,5,5.6767,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",5,4.0758,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",5,7.2435,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),5,5.9531,
+PHQ-9,HZ,MDC95 by expected score,6,6.0960,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",6,4.1623,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",6,7.8309,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),6,7.7803,
+PHQ-9,HZ,MDC95 by expected score,7,6.4978,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",7,4.3316,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",7,8.3354,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),7,9.6410,
+PHQ-9,HZ,MDC95 by expected score,8,6.9059,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",8,4.6881,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",8,8.7661,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),8,11.6205,
+PHQ-9,HZ,MDC95 by expected score,9,7.2984,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",9,5.1946,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",9,9.1253,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),9,13.6189,
+PHQ-9,HZ,MDC95 by expected score,10,7.6458,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",10,5.7055,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",10,9.4009,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),10,15.4683,
+PHQ-9,HZ,MDC95 by expected score,11,7.9284,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",11,6.1511,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",11,9.6094,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),11,17.0213,
+PHQ-9,HZ,MDC95 by expected score,12,8.1463,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",12,6.5201,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",12,9.7351,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),12,18.2466,
+PHQ-9,HZ,MDC95 by expected score,13,8.2967,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",13,6.7982,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",13,9.7969,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),13,19.1052,
+PHQ-9,HZ,MDC95 by expected score,14,8.3895,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",14,7.0051,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",14,9.7871,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),14,19.6488,
+PHQ-9,HZ,MDC95 by expected score,15,8.4221,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",15,7.1387,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",15,9.7173,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),15,19.8600,
+PHQ-9,HZ,MDC95 by expected score,16,8.3924,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",16,7.2063,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",16,9.5843,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),16,19.7279,
+PHQ-9,HZ,MDC95 by expected score,17,8.3193,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",17,7.2022,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",17,9.4111,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),17,19.3530,
+PHQ-9,HZ,MDC95 by expected score,18,8.1869,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",18,7.1591,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",18,9.1837,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),18,18.6518,
+PHQ-9,HZ,MDC95 by expected score,19,7.9994,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",19,7.0110,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",19,8.9234,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),19,17.6426,
+PHQ-9,HZ,MDC95 by expected score,20,7.7534,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",20,6.8330,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",20,8.5986,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),20,16.3088,
+PHQ-9,HZ,MDC95 by expected score,21,7.4337,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",21,6.5411,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",21,8.2653,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),21,14.5768,
+PHQ-9,HZ,MDC95 by expected score,22,7.0379,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",22,6.1789,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",22,7.8520,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),22,12.4682,
+PHQ-9,HZ,MDC95 by expected score,23,6.5420,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",23,5.7218,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",23,7.3573,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),23,9.9305,
+PHQ-9,HZ,MDC95 by expected score,24,5.8961,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HZ,"MDC95 by expected score, 5th percentile of people",24,5.0688,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,"MDC95 by expected score, 95th percentile of people",24,6.7228,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HZ,change of 6 or more either way (%),24,6.9656,
+PHQ-9,HS,SD,,4.1628,
+PHQ-9,HS,alpha,,0.8408,
+PHQ-9,HS,"MDC95, Wang formula",,4.6040,
+PHQ-9,HS,"MDC95, model error variance averaged over adults",,4.1263,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,change of 6 or more either way (%),all adults,2.7684,
+PHQ-9,HS,change of 6 or more either way (%),expected score 10 or more,15.3322,
+PHQ-9,HS,MDC95 by expected score,1,2.6044,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",1,1.9485,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",1,3.4167,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),1,0.0908,
+PHQ-9,HS,MDC95 by expected score,2,3.5654,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",2,2.6646,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",2,4.6330,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),2,0.5885,
+PHQ-9,HS,MDC95 by expected score,3,4.3032,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",3,3.2699,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",3,5.5677,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),3,1.6498,
+PHQ-9,HS,MDC95 by expected score,4,4.8953,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",4,3.7733,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",4,6.3139,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),4,3.1087,
+PHQ-9,HS,MDC95 by expected score,5,5.3491,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",5,3.9451,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",5,6.9429,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),5,4.6486,
+PHQ-9,HS,MDC95 by expected score,6,5.7326,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",6,4.0250,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",6,7.4764,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),6,6.1825,
+PHQ-9,HS,MDC95 by expected score,7,6.0984,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",7,4.1709,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",7,7.9396,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),7,7.7650,
+PHQ-9,HS,MDC95 by expected score,8,6.4734,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",8,4.4865,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",8,8.3602,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),8,9.4809,
+PHQ-9,HS,MDC95 by expected score,9,6.8311,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",9,4.9353,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",9,8.6821,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),9,11.2097,
+PHQ-9,HS,MDC95 by expected score,10,7.1661,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",10,5.3661,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",10,8.9721,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),10,12.9204,
+PHQ-9,HS,MDC95 by expected score,11,7.4362,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",11,5.7245,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",11,9.1680,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),11,14.3599,
+PHQ-9,HS,MDC95 by expected score,12,7.6427,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",12,6.0063,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",12,9.2771,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),12,15.4998,
+PHQ-9,HS,MDC95 by expected score,13,7.8035,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",13,6.2386,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",13,9.3626,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),13,16.4026,
+PHQ-9,HS,MDC95 by expected score,14,7.9163,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",14,6.4545,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",14,9.3850,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),14,17.0526,
+PHQ-9,HS,MDC95 by expected score,15,7.9558,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",15,6.5892,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",15,9.3151,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),15,17.3067,
+PHQ-9,HS,MDC95 by expected score,16,7.9507,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",16,6.6868,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",16,9.2109,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),16,17.3121,
+PHQ-9,HS,MDC95 by expected score,17,7.8970,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",17,6.7467,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",17,9.0517,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),17,17.0464,
+PHQ-9,HS,MDC95 by expected score,18,7.7860,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",18,6.7015,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",18,8.8679,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),18,16.4659,
+PHQ-9,HS,MDC95 by expected score,19,7.6164,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",19,6.6162,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",19,8.6025,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),19,15.5478,
+PHQ-9,HS,MDC95 by expected score,20,7.3883,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",20,6.4728,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",20,8.3380,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),20,14.3303,
+PHQ-9,HS,MDC95 by expected score,21,7.0936,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",21,6.2083,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",21,8.0045,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),21,12.7420,
+PHQ-9,HS,MDC95 by expected score,22,6.7388,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",22,5.8839,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",22,7.6364,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),22,10.8895,
+PHQ-9,HS,MDC95 by expected score,23,6.2355,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",23,5.4262,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",23,7.1018,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),23,8.3671,
+PHQ-9,HS,MDC95 by expected score,24,5.6448,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",24,4.8537,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",24,6.5413,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),24,5.8119,
+PHQ-9,HS,MDC95 by expected score,25,4.8356,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,HS,"MDC95 by expected score, 5th percentile of people",25,4.0550,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,"MDC95 by expected score, 95th percentile of people",25,5.6908,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,HS,change of 6 or more either way (%),25,3.1075,
+PHQ-9,MZ,SD,,4.1554,
+PHQ-9,MZ,alpha,,0.8401,
+PHQ-9,MZ,"MDC95, Wang formula",,4.6063,
+PHQ-9,MZ,"MDC95, model error variance averaged over adults",,4.2469,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,change of 6 or more either way (%),all adults,3.1076,
+PHQ-9,MZ,change of 6 or more either way (%),expected score 10 or more,17.5156,
+PHQ-9,MZ,MDC95 by expected score,1,2.5512,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",1,1.9744,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",1,3.0734,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),1,0.0465,
+PHQ-9,MZ,MDC95 by expected score,2,3.5750,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",2,3.0857,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",2,4.2893,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),2,0.4805,
+PHQ-9,MZ,MDC95 by expected score,3,4.3874,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",3,3.8108,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",3,5.3266,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),3,1.6873,
+PHQ-9,MZ,MDC95 by expected score,4,5.0104,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",4,4.1548,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",4,6.1407,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),4,3.4038,
+PHQ-9,MZ,MDC95 by expected score,5,5.5030,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",5,4.4148,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",5,6.8131,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),5,5.2119,
+PHQ-9,MZ,MDC95 by expected score,6,5.9396,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",6,4.6836,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",6,7.4030,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),6,7.0341,
+PHQ-9,MZ,MDC95 by expected score,7,6.3642,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",7,5.0017,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",7,7.9392,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),7,8.9531,
+PHQ-9,MZ,MDC95 by expected score,8,6.7765,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",8,5.3720,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",8,8.4262,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),8,10.9509,
+PHQ-9,MZ,MDC95 by expected score,9,7.1597,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",9,5.7633,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",9,8.8512,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),9,12.9166,
+PHQ-9,MZ,MDC95 by expected score,10,7.4966,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",10,6.1399,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",10,9.1998,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),10,14.7170,
+PHQ-9,MZ,MDC95 by expected score,11,7.7796,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",11,6.4748,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",11,9.4676,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),11,16.2681,
+PHQ-9,MZ,MDC95 by expected score,12,8.0072,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",12,6.7534,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",12,9.6530,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),12,17.5351,
+PHQ-9,MZ,MDC95 by expected score,13,8.1772,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",13,6.9767,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",13,9.7689,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),13,18.4911,
+PHQ-9,MZ,MDC95 by expected score,14,8.2923,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",14,7.1432,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",14,9.7946,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),14,19.1530,
+PHQ-9,MZ,MDC95 by expected score,15,8.3561,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",15,7.2550,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",15,9.7683,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),15,19.5307,
+PHQ-9,MZ,MDC95 by expected score,16,8.3606,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",16,7.3070,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",16,9.6645,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),16,19.5871,
+PHQ-9,MZ,MDC95 by expected score,17,8.3096,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",17,7.2954,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",17,9.5102,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),17,19.3374,
+PHQ-9,MZ,MDC95 by expected score,18,8.2152,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",18,7.2403,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",18,9.3087,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),18,18.8530,
+PHQ-9,MZ,MDC95 by expected score,19,8.0557,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",19,7.1234,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",19,9.0510,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),19,18.0075,
+PHQ-9,MZ,MDC95 by expected score,20,7.8368,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",20,6.9199,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",20,8.7551,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),20,16.8287,
+PHQ-9,MZ,MDC95 by expected score,21,7.5580,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",21,6.6747,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",21,8.4178,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),21,15.3318,
+PHQ-9,MZ,MDC95 by expected score,22,7.1833,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",22,6.3183,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",22,8.0162,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),22,13.3225,
+PHQ-9,MZ,MDC95 by expected score,23,6.7088,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",23,5.8572,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",23,7.5452,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),23,10.8864,
+PHQ-9,MZ,MDC95 by expected score,24,6.0823,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",24,5.2547,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",24,6.9084,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),24,7.9491,
+PHQ-9,MZ,MDC95 by expected score,25,5.2733,"1.96 sqrt(2 x mean error variance given the person): model quantity, not the published formula"
+PHQ-9,MZ,"MDC95 by expected score, 5th percentile of people",25,4.4877,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,"MDC95 by expected score, 95th percentile of people",25,6.0906,"1.96 sqrt(2 x this percentile, over people, of the error variance given the person): model quantity"
+PHQ-9,MZ,change of 6 or more either way (%),25,4.8876,

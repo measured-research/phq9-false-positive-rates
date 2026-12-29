@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the paper when you use this code or these results."
+type: software
+title: "False-positive rates of PHQ-9 responder rules: analysis code and results"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    orcid: "https://orcid.org/0000-0001-7274-9430"
+    affiliation: "Stanford University School of Medicine"
+repository-code: "https://github.com/measured-research/phq9-false-positive-rates"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Treatment Response or Measurement Error? Certified False-Positive Limits for PHQ-9 Responder Criteria"
+  authors:
+    - family-names: Kao
+      given-names: Ming-Chih
+      orcid: "https://orcid.org/0000-0001-7274-9430"
+  journal: medRxiv
+  year: 2026
+  doi: 10.64898/2026.12.27.26371553
+  notes: "Preprint"

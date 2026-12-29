@@ -1,0 +1,12 @@
+model,item_type,published_code_compared,result,not_covered_by_published_code
+A,mirt's own (graded),none needed,,
+F2,mirt's own (graded),none needed,,
+TL,mirt's own (graded),none needed,,
+BF,mirt's own (graded),none needed,,
+RS,our formula in mirt (createItem),"MultOrdRS 0.1-4 (CRAN), cumulative model, middle threshold fixed",agrees,item slopes (the package has equal slopes)
+RT,our formula in mirt (createItem),"MultOrdRS 0.1-4 (CRAN), cumulative model, middle threshold fixed",agrees,item slopes; somatic factor: none found
+RB,our formula in mirt (createItem),"MultOrdRS 0.1-4 (CRAN), cumulative model, middle threshold fixed",agrees,item slopes; somatic and cognitive-affective factors: none found
+H,our formula in mirt (createItem),"Magnus and Liu 2022, R script, osf.io/frjm6; zirt 0.1.0 (R package)",agrees,
+HZ,our formula in mirt (createItem); always-zero class: mirt's two-class mixture,"Magnus and Liu 2022, R script, osf.io/frjm6; zirt 0.1.0 (R package)",agrees,always-zero class in a two-trait hurdle model: none found (zirt has it for one trait)
+HS,our formula in mirt (createItem),"Magnus and Liu 2022, R script, osf.io/frjm6; zirt 0.1.0 (R package): hurdle part",agrees,somatic factor: none found
+MZ,our formula in mirt (createItem),"Magnus and Liu 2022, R script for the zero-inflated model, osf.io/frjm6",agrees,

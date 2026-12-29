@@ -1,0 +1,122 @@
+scale,model,check,value,limit,result
+PHQ-9,A,"261 averages by score and threshold, largest difference (standard errors)",2.51995837754793,4.5,agree
+PHQ-9,A,"shares of people above 5%, largest difference (standard errors)",2.8769149961824,4.5,agree
+PHQ-9,A,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,A,local search above the largest found (points),0.000478432038445192,0.1,agree
+PHQ-9,A,"change of 6 either way, all adults (standard errors)",0.974362497677833,4,agree
+PHQ-9,A,"change of 6 either way, expected 10 or more (standard errors)",0.0485648797587723,4,agree
+PHQ-9,A,"alpha, simulated",0.000215533491402353,0.005,agree
+PHQ-9,A,"MDC95 by the published formula, simulated (points)",0.000412834890572533,0.04,agree
+PHQ-9,A,MDC95 at expected score 5 (standard errors; difference 0.0006 points),1.13118448160389,4,agree
+PHQ-9,A,MDC95 at expected score 10 (standard errors; difference 0.0009 points),2.26354460721553,4,agree
+PHQ-9,A,MDC95 at expected score 15 (standard errors; difference 0.0000 points),0.242238152123945,4,agree
+PHQ-9,F2,"261 averages by score and threshold, largest difference (standard errors)",3.04208346876076,4.5,agree
+PHQ-9,F2,"shares of people above 5%, largest difference (standard errors)",2.62140720914918,4.5,agree
+PHQ-9,F2,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,F2,local search above the largest found (points),0.000496179620735226,0.1,agree
+PHQ-9,F2,"change of 6 either way, all adults (standard errors)",1.04802140493935,4,agree
+PHQ-9,F2,"change of 6 either way, expected 10 or more (standard errors)",1.09918285654364,4,agree
+PHQ-9,F2,"alpha, simulated",0.000342379443579177,0.005,agree
+PHQ-9,F2,"MDC95 by the published formula, simulated (points)",0.00138961662620041,0.04,agree
+PHQ-9,F2,MDC95 at expected score 5 (standard errors; difference 0.0004 points),0.735595898818899,4,agree
+PHQ-9,F2,MDC95 at expected score 10 (standard errors; difference 0.0003 points),0.288163574737824,4,agree
+PHQ-9,F2,MDC95 at expected score 15 (standard errors; difference 0.0002 points),0.0815988615129796,4,agree
+PHQ-9,TL,"261 averages by score and threshold, largest difference (standard errors)",2.29287691199751,4.5,agree
+PHQ-9,TL,"shares of people above 5%, largest difference (standard errors)",3.7106439572274,4.5,agree
+PHQ-9,TL,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,TL,local search above the largest found (points),0.000481516011225085,0.1,agree
+PHQ-9,TL,"change of 6 either way, all adults (standard errors)",0.986729749141384,4,agree
+PHQ-9,TL,"change of 6 either way, expected 10 or more (standard errors)",0.123118610870439,4,agree
+PHQ-9,TL,"alpha, simulated",0.000153478263066553,0.005,agree
+PHQ-9,TL,"MDC95 by the published formula, simulated (points)",5.95126550564373e-05,0.04,agree
+PHQ-9,TL,MDC95 at expected score 5 (standard errors; difference 0.0010 points),1.16479501448702,4,agree
+PHQ-9,TL,MDC95 at expected score 10 (standard errors; difference 0.0011 points),0.536515481712846,4,agree
+PHQ-9,TL,MDC95 at expected score 15 (standard errors; difference 0.0033 points),1.01229802770772,4,agree
+PHQ-9,BF,"261 averages by score and threshold, largest difference (standard errors)",1.82774051590999,4.5,agree
+PHQ-9,BF,"shares of people above 5%, largest difference (standard errors)",2.49473212192077,4.5,agree
+PHQ-9,BF,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,BF,local search above the largest found (points),0.0021776304759662,0.1,agree
+PHQ-9,BF,"change of 6 either way, all adults (standard errors)",0.820463685220488,4,agree
+PHQ-9,BF,"change of 6 either way, expected 10 or more (standard errors)",0.290141267708164,4,agree
+PHQ-9,BF,"alpha, simulated",0.000166691117260531,0.005,agree
+PHQ-9,BF,"MDC95 by the published formula, simulated (points)",0.000204114155640589,0.04,agree
+PHQ-9,BF,MDC95 at expected score 5 (standard errors; difference 0.0007 points),0.812785884459139,4,agree
+PHQ-9,BF,MDC95 at expected score 10 (standard errors; difference 0.0015 points),0.714965983413238,4,agree
+PHQ-9,BF,MDC95 at expected score 15 (standard errors; difference 0.0005 points),0.133404782289836,4,agree
+PHQ-9,RS,"270 averages by score and threshold, largest difference (standard errors)",2.30756417397044,4.5,agree
+PHQ-9,RS,"shares of people above 5%, largest difference (standard errors)",2.80410370600231,4.5,agree
+PHQ-9,RS,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,RS,local search above the largest found (points),0.000486238238224357,0.1,agree
+PHQ-9,RS,"change of 6 either way, all adults (standard errors)",0.62046062863776,4,agree
+PHQ-9,RS,"change of 6 either way, expected 10 or more (standard errors)",0.094245868195179,4,agree
+PHQ-9,RS,"alpha, simulated",0.00047630671079113,0.005,agree
+PHQ-9,RS,"MDC95 by the published formula, simulated (points)",0.000923911653686105,0.04,agree
+PHQ-9,RS,MDC95 at expected score 5 (standard errors; difference 0.0001 points),0.0152058837329446,4,agree
+PHQ-9,RS,MDC95 at expected score 10 (standard errors; difference 0.0030 points),0.296419219280107,4,agree
+PHQ-9,RS,MDC95 at expected score 15 (standard errors; difference 0.0082 points),0.647214514111309,4,agree
+PHQ-9,RT,"270 averages by score and threshold, largest difference (standard errors)",2.44572718158581,4.5,agree
+PHQ-9,RT,"shares of people above 5%, largest difference (standard errors)",4.43308,4.5,agree
+PHQ-9,RT,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,RT,local search above the largest found (points),0.00280023600211443,0.1,agree
+PHQ-9,RT,"change of 6 either way, all adults (standard errors)",0.359968706661352,4,agree
+PHQ-9,RT,"change of 6 either way, expected 10 or more (standard errors)",0.523732920570833,4,agree
+PHQ-9,RT,"alpha, simulated",9.62025025053048e-05,0.005,agree
+PHQ-9,RT,"MDC95 by the published formula, simulated (points)",0.00159641190424686,0.04,agree
+PHQ-9,RT,MDC95 at expected score 5 (standard errors; difference 0.0062 points),1.42857147926407,4,agree
+PHQ-9,RT,MDC95 at expected score 10 (standard errors; difference 0.0113 points),1.14797865749432,4,agree
+PHQ-9,RT,MDC95 at expected score 15 (standard errors; difference 0.0193 points),1.46116246388592,4,agree
+PHQ-9,RB,"270 averages by score and threshold, largest difference (standard errors)",2.40569352128388,4.5,agree
+PHQ-9,RB,"shares of people above 5%, largest difference (standard errors)",2.98211655573792,4.5,agree
+PHQ-9,RB,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,RB,local search above the largest found (points),0.0437830992036368,0.1,agree
+PHQ-9,RB,"change of 6 either way, all adults (standard errors)",0.127750709188921,4,agree
+PHQ-9,RB,"change of 6 either way, expected 10 or more (standard errors)",0.0677750001609478,4,agree
+PHQ-9,RB,"alpha, simulated",4.32828331515811e-05,0.005,agree
+PHQ-9,RB,"MDC95 by the published formula, simulated (points)",0.00273959878106389,0.04,agree
+PHQ-9,RB,MDC95 at expected score 5 (standard errors; difference 0.0035 points),0.823900571795884,4,agree
+PHQ-9,RB,MDC95 at expected score 10 (standard errors; difference 0.0154 points),1.65759544536391,4,agree
+PHQ-9,RB,MDC95 at expected score 15 (standard errors; difference 0.0209 points),1.61794534993716,4,agree
+PHQ-9,H,"252 averages by score and threshold, largest difference (standard errors)",2.09615888214162,4.5,agree
+PHQ-9,H,"shares of people above 5%, largest difference (standard errors)",3.21234335889698,4.5,agree
+PHQ-9,H,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,H,local search above the largest found (points),0.000483217964802218,0.1,agree
+PHQ-9,H,"change of 6 either way, all adults (standard errors)",1.23900515137273,4,agree
+PHQ-9,H,"change of 6 either way, expected 10 or more (standard errors)",0.119179796538488,4,agree
+PHQ-9,H,"alpha, simulated",0.000442156551357931,0.005,agree
+PHQ-9,H,"MDC95 by the published formula, simulated (points)",0.00240041841098115,0.04,agree
+PHQ-9,H,MDC95 at expected score 5 (standard errors; difference 0.0076 points),1.82475731726701,4,agree
+PHQ-9,H,MDC95 at expected score 10 (standard errors; difference 0.0088 points),1.04266797802342,4,agree
+PHQ-9,H,MDC95 at expected score 15 (standard errors; difference 0.0081 points),0.837851445871859,4,agree
+PHQ-9,HZ,"252 averages by score and threshold, largest difference (standard errors)",2.40514809478122,4.5,agree
+PHQ-9,HZ,"shares of people above 5%, largest difference (standard errors)",3.9598980353684,4.5,agree
+PHQ-9,HZ,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,HZ,local search above the largest found (points),0.000496874598461559,0.1,agree
+PHQ-9,HZ,"change of 6 either way, all adults (standard errors)",1.09349779318074,4,agree
+PHQ-9,HZ,"change of 6 either way, expected 10 or more (standard errors)",0.357893787558764,4,agree
+PHQ-9,HZ,"alpha, simulated",0.000336835345006281,0.005,agree
+PHQ-9,HZ,"MDC95 by the published formula, simulated (points)",0.00172919920896319,0.04,agree
+PHQ-9,HZ,MDC95 at expected score 5 (standard errors; difference 0.0038 points),1.05720961791217,4,agree
+PHQ-9,HZ,MDC95 at expected score 10 (standard errors; difference 0.0134 points),1.76592487247476,4,agree
+PHQ-9,HZ,MDC95 at expected score 15 (standard errors; difference 0.0084 points),0.941168875903253,4,agree
+PHQ-9,HS,"261 averages by score and threshold, largest difference (standard errors)",2.78629097262984,4.5,agree
+PHQ-9,HS,"shares of people above 5%, largest difference (standard errors)",4.41528016346578,4.5,agree
+PHQ-9,HS,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,HS,local search above the largest found (points),0.00367817054053265,0.1,agree
+PHQ-9,HS,"change of 6 either way, all adults (standard errors)",1.59237271961444,4,agree
+PHQ-9,HS,"change of 6 either way, expected 10 or more (standard errors)",0.744815351357395,4,agree
+PHQ-9,HS,"alpha, simulated",0.000431841037468184,0.005,agree
+PHQ-9,HS,"MDC95 by the published formula, simulated (points)",0.00240435673823836,0.04,agree
+PHQ-9,HS,MDC95 at expected score 5 (standard errors; difference 0.0028 points),0.725476742426317,4,agree
+PHQ-9,HS,MDC95 at expected score 10 (standard errors; difference 0.0039 points),0.481751824122145,4,agree
+PHQ-9,HS,MDC95 at expected score 15 (standard errors; difference 0.0095 points),0.942435524154517,4,agree
+PHQ-9,MZ,"252 averages by score and threshold, largest difference (standard errors)",2.02809659271374,4.5,agree
+PHQ-9,MZ,"shares of people above 5%, largest difference (standard errors)",2.56543473070926,4.5,agree
+PHQ-9,MZ,random people and local search above a certified bound (points),0,0.001,agree
+PHQ-9,MZ,local search above the largest found (points),0.000486300347779967,0.1,agree
+PHQ-9,MZ,"change of 6 either way, all adults (standard errors)",1.33964804055808,4,agree
+PHQ-9,MZ,"change of 6 either way, expected 10 or more (standard errors)",0.71442416658885,4,agree
+PHQ-9,MZ,"alpha, simulated",0.000677574911308931,0.005,agree
+PHQ-9,MZ,"MDC95 by the published formula, simulated (points)",0.00141160716526834,0.04,agree
+PHQ-9,MZ,MDC95 at expected score 5 (standard errors; difference 0.0018 points),0.546574963933587,4,agree
+PHQ-9,MZ,MDC95 at expected score 10 (standard errors; difference 0.0055 points),0.768049346197367,4,agree
+PHQ-9,MZ,MDC95 at expected score 15 (standard errors; difference 0.0075 points),0.775773572284747,4,agree

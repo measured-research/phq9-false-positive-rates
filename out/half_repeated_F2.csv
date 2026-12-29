@@ -1,0 +1,133 @@
+scale,model,rule,design,quantity,people,value_pct,note
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 10 or more,1.712,
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",largest found,"central 99%, expected score 10 or more",4.347,expected score 10.00
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 10 or more,0.140,
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",largest found,"central 99%, expected score 10 or more",0.527,expected score 10.00
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 10 or more,1.123,
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",largest found,"central 99%, expected score 10 or more",3.001,expected score 10.00
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 10 or more,0.422,
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",largest found,"central 99%, expected score 10 or more",1.458,expected score 10.00
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 10 or more,0.157,
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",largest found,"central 99%, expected score 10 or more",0.607,expected score 10.00
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 10 or more,0.046,
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",largest found,"central 99%, expected score 10 or more",0.194,expected score 10.00
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 10 or more,10.837,
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",largest found,"central 99%, expected score 10 or more",12.257,expected score 14.72
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 10 or more,3.738,
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",largest found,"central 99%, expected score 10 or more",4.408,expected score 13.58
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 10 or more,6.625,
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",largest found,"central 99%, expected score 10 or more",7.835,expected score 15.03
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 10 or more,6.697,
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",largest found,"central 99%, expected score 10 or more",7.865,expected score 14.40
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 10 or more,3.301,
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",largest found,"central 99%, expected score 10 or more",4.112,expected score 14.72
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 10 or more,1.295,
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",largest found,"central 99%, expected score 10 or more",1.630,expected score 14.06
+PHQ-9,F2,50%,"1 baseline, 1 follow-up","largest, certified bound","central 99%, expected score 10 or more",4.377,attained 4.347
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",0.536,attained 0.527
+PHQ-9,F2,50%,"2 baselines, 1 follow-up","largest, certified bound","central 99%, expected score 10 or more",3.032,attained 3.001
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",1.478,attained 1.458
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",0.616,attained 0.607
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",0.197,attained 0.194
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up","largest, certified bound","central 99%, expected score 10 or more",12.294,attained 12.257
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",4.438,attained 4.408
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up","largest, certified bound","central 99%, expected score 10 or more",7.866,attained 7.835
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",7.895,attained 7.865
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",4.135,attained 4.112
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups","largest, certified bound","central 99%, expected score 10 or more",1.646,attained 1.630
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 10,4.168,4092 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 10,0.483,4092 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 10,2.886,4092 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 10,1.359,4092 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 10,0.568,4092 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 10,0.179,4092 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 10,10.158,4092 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 10,3.684,4092 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 10,5.858,4092 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 10,6.293,4092 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 10,2.889,4092 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 10,1.189,4092 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 12,2.259,2638 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 12,0.167,2638 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 12,1.467,2638 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 12,0.522,2638 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 12,0.183,2638 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 12,0.052,2638 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 12,11.137,2638 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 12,4.010,2638 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 12,6.769,2638 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 12,7.015,2638 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 12,3.442,2638 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 12,1.389,2638 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 15,0.749,1401 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 15,0.023,1401 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 15,0.445,1401 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 15,0.085,1401 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 15,0.023,1401 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 15,0.006,1401 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 15,11.717,1401 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 15,4.075,1401 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 15,7.379,1401 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 15,7.388,1401 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 15,3.786,1401 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 15,1.473,1401 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 18,0.161,749 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 18,0.001,749 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 18,0.089,749 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 18,0.006,749 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 18,0.001,749 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 18,0.000,749 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 18,11.041,749 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 18,3.517,749 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 18,6.929,749 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 18,6.681,749 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 18,3.377,749 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 18,1.238,749 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",average,expected score 20,0.038,469 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",average,expected score 20,0.000,469 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",average,expected score 20,0.020,469 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",average,expected score 20,0.000,469 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",average,expected score 20,0.000,469 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",average,expected score 20,0.000,469 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",average,expected score 20,9.773,469 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",average,expected score 20,2.772,469 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",average,expected score 20,5.996,469 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",average,expected score 20,5.517,469 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",average,expected score 20,2.675,469 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",average,expected score 20,0.921,469 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",detection,expected score 11 to 3,90.214,1631 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",detection,expected score 11 to 3,82.463,1631 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",detection,expected score 11 to 3,91.067,1631 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",detection,expected score 11 to 3,94.215,1631 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",detection,expected score 11 to 3,95.682,1631 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",detection,expected score 11 to 3,83.462,1631 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",detection,expected score 11 to 3,87.569,1631 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",detection,expected score 11 to 3,80.780,1631 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",detection,expected score 11 to 3,90.553,1631 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",detection,expected score 11 to 3,87.623,1631 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",detection,expected score 11 to 3,93.422,1631 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",detection,expected score 11 to 3,83.895,1631 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",detection,expected score 11 to 6,47.457,1631 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",detection,expected score 11 to 6,26.995,1631 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",detection,expected score 11 to 6,45.496,1631 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",detection,expected score 11 to 6,45.477,1631 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",detection,expected score 11 to 6,42.547,1631 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",detection,expected score 11 to 6,23.384,1631 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",detection,expected score 11 to 6,56.161,1631 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",detection,expected score 11 to 6,41.381,1631 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",detection,expected score 11 to 6,54.467,1631 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",detection,expected score 11 to 6,52.935,1631 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",detection,expected score 11 to 6,54.360,1631 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",detection,expected score 11 to 6,36.527,1631 people
+PHQ-9,F2,50%,"1 baseline, 1 follow-up",detection,expected score 20 to 10,54.555,1902 people
+PHQ-9,F2,50%,"1 baseline, both of 2 follow-ups",detection,expected score 20 to 10,32.928,1902 people
+PHQ-9,F2,50%,"2 baselines, 1 follow-up",detection,expected score 20 to 10,52.956,1902 people
+PHQ-9,F2,50%,"1 baseline, mean of 2 follow-ups",detection,expected score 20 to 10,55.320,1902 people
+PHQ-9,F2,50%,"2 baselines, mean of 2 follow-ups",detection,expected score 20 to 10,53.230,1902 people
+PHQ-9,F2,50%,"2 baselines, both of 2 follow-ups",detection,expected score 20 to 10,29.887,1902 people
+PHQ-9,F2,drop 5,"1 baseline, 1 follow-up",detection,expected score 20 to 10,93.747,1902 people
+PHQ-9,F2,drop 5,"1 baseline, both of 2 follow-ups",detection,expected score 20 to 10,89.168,1902 people
+PHQ-9,F2,drop 5,"2 baselines, 1 follow-up",detection,expected score 20 to 10,95.316,1902 people
+PHQ-9,F2,drop 5,"1 baseline, mean of 2 follow-ups",detection,expected score 20 to 10,95.424,1902 people
+PHQ-9,F2,drop 5,"2 baselines, mean of 2 follow-ups",detection,expected score 20 to 10,98.029,1902 people
+PHQ-9,F2,drop 5,"2 baselines, both of 2 follow-ups",detection,expected score 20 to 10,91.320,1902 people

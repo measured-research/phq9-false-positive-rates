@@ -1,0 +1,8 @@
+rule,plan,average_lowest_pct,average_highest_pct,largest_found_lowest_pct,largest_found_highest_pct,largest_certified_lowest_pct,largest_certified_highest_pct,detection_11_to_3_lowest_pct,detection_11_to_3_highest_pct,detection_11_to_6_lowest_pct,detection_11_to_6_highest_pct,detection_20_to_10_lowest_pct,detection_20_to_10_highest_pct,item_values,models
+at least 5 points,"1 baseline, 1 follow-up",10.158,13.482,12.257,20.431,12.282,20.681,85.890,88.357,55.732,56.444,90.788,94.180,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 5 points,"1 baseline, both of 2 follow-ups",3.414,4.998,4.408,9.101,4.427,9.343,78.491,81.923,40.960,41.832,84.413,89.891,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 5 points,"2 baselines, 1 follow-up",6.076,9.042,7.835,15.681,7.866,15.931,88.802,91.270,54.108,54.572,92.477,95.699,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 5 points,"2 baselines, mean of 2 follow-ups",2.932,5.131,4.112,10.728,4.128,10.978,91.768,94.038,54.064,54.564,96.176,98.242,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 5 points,"2 baselines, both of 2 follow-ups",1.139,2.066,1.630,4.792,1.640,4.892,81.249,85.049,36.071,36.919,86.393,92.007,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 50%,"1 baseline, 1 follow-up",1.479,2.988,4.276,13.569,4.377,13.762,88.377,90.945,47.013,47.639,53.841,54.672,mirt,A F2 TL BF RS RT RB H HZ HS MZ
+at least 50%,"2 baselines, both of 2 follow-ups",0.036,0.149,0.188,1.876,0.197,1.926,80.372,85.401,22.872,23.630,29.100,30.033,mirt,A F2 TL BF RS RT RB H HZ HS MZ

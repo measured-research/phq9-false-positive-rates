@@ -1,0 +1,850 @@
+scale,model,design,threshold,quantity,people,value_pct,note
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,average,all adults,1.851,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,share above 5%,all adults,14.349,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,average,expected score 10 or more,7.244,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,share above 5%,expected score 10 or more,90.802,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,90th percentile,expected score 10 or more,9.340,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,95th percentile,expected score 10 or more,9.881,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,average,all adults,1.142,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,share above 5%,all adults,6.385,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,average,expected score 10 or more,5.178,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,share above 5%,expected score 10 or more,55.122,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,90th percentile,expected score 10 or more,7.099,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,95th percentile,expected score 10 or more,7.626,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,average,all adults,0.706,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,share above 5%,all adults,1.509,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,average,expected score 10 or more,3.627,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,share above 5%,expected score 10 or more,14.320,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,90th percentile,expected score 10 or more,5.298,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,95th percentile,expected score 10 or more,5.784,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,average,all adults,0.435,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,share above 5%,all adults,0.130,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,average,expected score 10 or more,2.484,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,share above 5%,expected score 10 or more,1.216,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,90th percentile,expected score 10 or more,3.869,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,95th percentile,expected score 10 or more,4.306,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,average,all adults,0.267,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,average,expected score 10 or more,1.664,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,90th percentile,expected score 10 or more,2.768,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,95th percentile,expected score 10 or more,3.141,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,average,all adults,0.163,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,average,expected score 10 or more,1.095,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,90th percentile,expected score 10 or more,1.944,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,95th percentile,expected score 10 or more,2.255,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,average,all adults,0.098,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,average,expected score 10 or more,0.705,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,90th percentile,expected score 10 or more,1.334,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,95th percentile,expected score 10 or more,1.587,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,average,all adults,0.059,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,average,expected score 10 or more,0.444,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,90th percentile,expected score 10 or more,0.896,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,95th percentile,expected score 10 or more,1.091,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,average,all adults,0.035,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,average,expected score 10 or more,0.276,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,90th percentile,expected score 10 or more,0.589,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,95th percentile,expected score 10 or more,0.738,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,average,all adults,0.020,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,average,expected score 10 or more,0.168,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,90th percentile,expected score 10 or more,0.378,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,95th percentile,expected score 10 or more,0.487,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,average,all adults,0.012,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,average,expected score 10 or more,0.100,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,90th percentile,expected score 10 or more,0.238,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,95th percentile,expected score 10 or more,0.315,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,average,all adults,3.754,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,share above 5%,all adults,27.762,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,average,expected score 10 or more,15.420,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,share above 5%,expected score 10 or more,99.631,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,90th percentile,expected score 10 or more,19.383,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,95th percentile,expected score 10 or more,20.322,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,average,all adults,2.417,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,share above 5%,all adults,18.845,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,average,expected score 10 or more,11.513,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,share above 5%,expected score 10 or more,97.899,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,90th percentile,expected score 10 or more,15.352,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,95th percentile,expected score 10 or more,16.305,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,average,all adults,1.555,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,share above 5%,all adults,12.273,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,average,expected score 10 or more,8.400,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,share above 5%,expected score 10 or more,89.273,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,90th percentile,expected score 10 or more,11.921,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,95th percentile,expected score 10 or more,12.858,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,average,all adults,0.996,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,share above 5%,all adults,7.069,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,average,expected score 10 or more,5.988,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,share above 5%,expected score 10 or more,64.985,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,90th percentile,expected score 10 or more,9.065,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,95th percentile,expected score 10 or more,9.946,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,average,all adults,0.634,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,share above 5%,all adults,3.032,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,average,expected score 10 or more,4.170,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,share above 5%,expected score 10 or more,31.582,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,90th percentile,expected score 10 or more,6.747,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,95th percentile,expected score 10 or more,7.531,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,average,all adults,0.400,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,share above 5%,all adults,0.838,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,average,expected score 10 or more,2.842,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,share above 5%,expected score 10 or more,9.269,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,90th percentile,expected score 10 or more,4.915,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,95th percentile,expected score 10 or more,5.603,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,average,all adults,0.250,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,share above 5%,all adults,0.116,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,average,expected score 10 or more,1.896,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,share above 5%,expected score 10 or more,1.342,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,90th percentile,expected score 10 or more,3.500,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,95th percentile,expected score 10 or more,4.083,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,average,all adults,0.155,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,average,expected score 10 or more,1.237,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,share above 5%,expected score 10 or more,0.006,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,90th percentile,expected score 10 or more,2.435,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,95th percentile,expected score 10 or more,2.909,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,average,all adults,0.094,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,average,expected score 10 or more,0.792,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,90th percentile,expected score 10 or more,1.657,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,95th percentile,expected score 10 or more,2.031,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,average,all adults,0.057,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,average,expected score 10 or more,0.497,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,90th percentile,expected score 10 or more,1.101,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,95th percentile,expected score 10 or more,1.388,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,average,all adults,0.034,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,average,expected score 10 or more,0.305,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,90th percentile,expected score 10 or more,0.714,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,95th percentile,expected score 10 or more,0.927,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,average,all adults,0.020,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,average,expected score 10 or more,0.184,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,90th percentile,expected score 10 or more,0.452,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,95th percentile,expected score 10 or more,0.605,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,average,all adults,0.011,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,average,expected score 10 or more,0.109,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,90th percentile,expected score 10 or more,0.279,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,95th percentile,expected score 10 or more,0.387,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,average,all adults,0.006,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,average,expected score 10 or more,0.063,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,90th percentile,expected score 10 or more,0.168,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,95th percentile,expected score 10 or more,0.241,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,average,all adults,0.004,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,average,expected score 10 or more,0.036,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,90th percentile,expected score 10 or more,0.098,
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,95th percentile,expected score 10 or more,0.146,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,average,all adults,4.289,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,share above 5%,all adults,35.590,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,average,expected score 10 or more,12.516,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,share above 5%,expected score 10 or more,99.472,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,90th percentile,expected score 10 or more,14.914,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,95th percentile,expected score 10 or more,15.502,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,average,all adults,2.004,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,share above 5%,all adults,15.277,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,average,expected score 10 or more,7.552,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,share above 5%,expected score 10 or more,91.622,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,90th percentile,expected score 10 or more,9.872,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,95th percentile,expected score 10 or more,10.454,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,average,all adults,0.943,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,share above 5%,all adults,3.566,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,average,expected score 10 or more,4.309,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,share above 5%,expected score 10 or more,31.571,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,90th percentile,expected score 10 or more,6.232,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,95th percentile,expected score 10 or more,6.789,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,average,all adults,0.438,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,share above 5%,all adults,0.135,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,average,expected score 10 or more,2.315,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,share above 5%,expected score 10 or more,1.205,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,90th percentile,expected score 10 or more,3.717,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,95th percentile,expected score 10 or more,4.184,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,average,all adults,0.197,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,average,expected score 10 or more,1.161,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,90th percentile,expected score 10 or more,2.076,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,95th percentile,expected score 10 or more,2.410,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,average,all adults,0.088,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,average,expected score 10 or more,0.555,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,90th percentile,expected score 10 or more,1.099,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,95th percentile,expected score 10 or more,1.335,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,average,all adults,0.037,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,average,expected score 10 or more,0.251,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,90th percentile,expected score 10 or more,0.545,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,95th percentile,expected score 10 or more,0.694,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,average,all adults,0.015,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,average,expected score 10 or more,0.105,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,90th percentile,expected score 10 or more,0.250,
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,95th percentile,expected score 10 or more,0.333,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,average,all adults,6.241,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,share above 5%,all adults,43.001,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,average,expected score 10 or more,20.265,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,share above 5%,expected score 10 or more,99.879,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,90th percentile,expected score 10 or more,24.149,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,95th percentile,expected score 10 or more,25.034,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,average,all adults,4.372,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,share above 5%,all adults,31.948,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,average,expected score 10 or more,16.324,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,share above 5%,expected score 10 or more,99.648,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,90th percentile,expected score 10 or more,20.315,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,95th percentile,expected score 10 or more,21.250,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,average,all adults,3.111,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,share above 5%,all adults,23.599,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,average,expected score 10 or more,12.943,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,share above 5%,expected score 10 or more,98.894,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,90th percentile,expected score 10 or more,16.872,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,95th percentile,expected score 10 or more,17.831,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,average,all adults,2.189,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,share above 5%,all adults,16.918,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,average,expected score 10 or more,10.106,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,share above 5%,expected score 10 or more,95.786,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,90th percentile,expected score 10 or more,13.827,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,95th percentile,expected score 10 or more,14.802,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,average,all adults,1.545,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,share above 5%,all adults,11.658,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,average,expected score 10 or more,7.759,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,share above 5%,expected score 10 or more,85.515,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,90th percentile,expected score 10 or more,11.164,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,95th percentile,expected score 10 or more,12.111,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,average,all adults,1.080,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,share above 5%,all adults,7.223,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,average,expected score 10 or more,5.865,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,share above 5%,expected score 10 or more,63.285,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,90th percentile,expected score 10 or more,8.887,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,95th percentile,expected score 10 or more,9.777,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,average,all adults,0.755,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,share above 5%,all adults,3.632,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,average,expected score 10 or more,4.369,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,share above 5%,expected score 10 or more,35.185,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,90th percentile,expected score 10 or more,6.975,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,95th percentile,expected score 10 or more,7.800,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,average,all adults,0.521,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,share above 5%,all adults,1.365,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,average,expected score 10 or more,3.199,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,share above 5%,expected score 10 or more,13.852,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,90th percentile,expected score 10 or more,5.383,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,95th percentile,expected score 10 or more,6.122,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,average,all adults,0.359,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,share above 5%,all adults,0.352,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,average,expected score 10 or more,2.308,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,share above 5%,expected score 10 or more,3.675,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,90th percentile,expected score 10 or more,4.095,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,95th percentile,expected score 10 or more,4.735,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,average,all adults,0.245,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,share above 5%,all adults,0.051,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,average,expected score 10 or more,1.642,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,share above 5%,expected score 10 or more,0.539,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,90th percentile,expected score 10 or more,3.068,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,95th percentile,expected score 10 or more,3.624,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,average,all adults,0.165,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,average,expected score 10 or more,1.148,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,90th percentile,expected score 10 or more,2.259,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,95th percentile,expected score 10 or more,2.723,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,average,all adults,0.111,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,average,expected score 10 or more,0.792,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,90th percentile,expected score 10 or more,1.636,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,95th percentile,expected score 10 or more,2.014,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,average,all adults,0.074,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,average,expected score 10 or more,0.539,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,90th percentile,expected score 10 or more,1.168,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,95th percentile,expected score 10 or more,1.473,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,average,all adults,0.048,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,average,expected score 10 or more,0.360,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,90th percentile,expected score 10 or more,0.816,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,95th percentile,expected score 10 or more,1.056,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,average,all adults,0.031,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,average,expected score 10 or more,0.238,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,90th percentile,expected score 10 or more,0.561,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,95th percentile,expected score 10 or more,0.743,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,average,all adults,0.020,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,average,expected score 10 or more,0.155,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,90th percentile,expected score 10 or more,0.379,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,95th percentile,expected score 10 or more,0.517,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,average,all adults,0.013,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,average,expected score 10 or more,0.099,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,90th percentile,expected score 10 or more,0.250,
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,95th percentile,expected score 10 or more,0.352,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,average,all adults,5.558,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,share above 5%,all adults,37.556,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,average,expected score 10 or more,20.260,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,share above 5%,expected score 10 or more,99.978,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,90th percentile,expected score 10 or more,24.084,
+PHQ-9,HS,"2 baselines, 1 follow-up",3,95th percentile,expected score 10 or more,24.965,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,average,all adults,3.830,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,share above 5%,all adults,27.657,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,average,expected score 10 or more,16.303,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,share above 5%,expected score 10 or more,99.736,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,90th percentile,expected score 10 or more,20.283,
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,95th percentile,expected score 10 or more,21.213,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,average,all adults,2.648,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,share above 5%,all adults,20.348,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,average,expected score 10 or more,12.921,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,share above 5%,expected score 10 or more,98.938,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,90th percentile,expected score 10 or more,16.871,
+PHQ-9,HS,"2 baselines, 1 follow-up",4,95th percentile,expected score 10 or more,17.843,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,average,all adults,1.830,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,share above 5%,all adults,14.623,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,average,expected score 10 or more,10.071,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,share above 5%,expected score 10 or more,95.225,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,90th percentile,expected score 10 or more,13.842,
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,95th percentile,expected score 10 or more,14.799,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,average,all adults,1.263,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,share above 5%,all adults,10.114,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,average,expected score 10 or more,7.723,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,share above 5%,expected score 10 or more,84.212,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,90th percentile,expected score 10 or more,11.203,
+PHQ-9,HS,"2 baselines, 1 follow-up",5,95th percentile,expected score 10 or more,12.123,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,average,all adults,0.871,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,share above 5%,all adults,6.332,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,average,expected score 10 or more,5.838,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,share above 5%,expected score 10 or more,62.378,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,90th percentile,expected score 10 or more,8.948,
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,95th percentile,expected score 10 or more,9.840,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,average,all adults,0.597,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,share above 5%,all adults,3.251,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,average,expected score 10 or more,4.342,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,share above 5%,expected score 10 or more,35.427,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,90th percentile,expected score 10 or more,7.039,
+PHQ-9,HS,"2 baselines, 1 follow-up",6,95th percentile,expected score 10 or more,7.850,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,average,all adults,0.407,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,share above 5%,all adults,1.250,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,average,expected score 10 or more,3.179,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,share above 5%,expected score 10 or more,14.540,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,90th percentile,expected score 10 or more,5.459,
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,95th percentile,expected score 10 or more,6.180,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,average,all adults,0.277,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,share above 5%,all adults,0.331,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,average,expected score 10 or more,2.298,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,share above 5%,expected score 10 or more,4.010,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,90th percentile,expected score 10 or more,4.176,
+PHQ-9,HS,"2 baselines, 1 follow-up",7,95th percentile,expected score 10 or more,4.814,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,average,all adults,0.187,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,share above 5%,all adults,0.043,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,average,expected score 10 or more,1.635,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,share above 5%,expected score 10 or more,0.539,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,90th percentile,expected score 10 or more,3.144,
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,95th percentile,expected score 10 or more,3.688,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,average,all adults,0.125,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,average,expected score 10 or more,1.146,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,90th percentile,expected score 10 or more,2.329,
+PHQ-9,HS,"2 baselines, 1 follow-up",8,95th percentile,expected score 10 or more,2.781,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,average,all adults,0.083,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,average,expected score 10 or more,0.794,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,90th percentile,expected score 10 or more,1.700,
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,95th percentile,expected score 10 or more,2.073,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,average,all adults,0.054,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,average,expected score 10 or more,0.542,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,90th percentile,expected score 10 or more,1.220,
+PHQ-9,HS,"2 baselines, 1 follow-up",9,95th percentile,expected score 10 or more,1.522,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,average,all adults,0.035,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,average,expected score 10 or more,0.365,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,90th percentile,expected score 10 or more,0.859,
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,95th percentile,expected score 10 or more,1.099,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,average,all adults,0.023,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,average,expected score 10 or more,0.243,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,90th percentile,expected score 10 or more,0.595,
+PHQ-9,HS,"2 baselines, 1 follow-up",10,95th percentile,expected score 10 or more,0.785,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,average,all adults,0.015,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,average,expected score 10 or more,0.159,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,90th percentile,expected score 10 or more,0.406,
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,95th percentile,expected score 10 or more,0.550,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,average,all adults,0.009,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,share above 5%,all adults,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,average,expected score 10 or more,0.103,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,90th percentile,expected score 10 or more,0.271,
+PHQ-9,HS,"2 baselines, 1 follow-up",11,95th percentile,expected score 10 or more,0.378,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,average,all adults,4.767,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,share above 5%,all adults,33.639,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,average,expected score 10 or more,17.897,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,share above 5%,expected score 10 or more,99.851,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,90th percentile,expected score 10 or more,21.848,
+PHQ-9,HS,"1 baseline, 1 follow-up",4,95th percentile,expected score 10 or more,22.705,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,average,all adults,2.576,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,share above 5%,all adults,19.788,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,average,expected score 10 or more,11.997,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,share above 5%,expected score 10 or more,98.377,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,90th percentile,expected score 10 or more,15.901,
+PHQ-9,HS,"1 baseline, 1 follow-up",5,95th percentile,expected score 10 or more,16.872,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,average,all adults,1.384,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,share above 5%,all adults,10.666,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,average,expected score 10 or more,7.668,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,share above 5%,expected score 10 or more,84.036,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,90th percentile,expected score 10 or more,11.099,
+PHQ-9,HS,"1 baseline, 1 follow-up",6,95th percentile,expected score 10 or more,12.066,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,average,all adults,0.730,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,share above 5%,all adults,4.051,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,average,expected score 10 or more,4.648,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,share above 5%,expected score 10 or more,41.226,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,90th percentile,expected score 10 or more,7.387,
+PHQ-9,HS,"1 baseline, 1 follow-up",7,95th percentile,expected score 10 or more,8.197,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,average,all adults,0.382,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,share above 5%,all adults,0.701,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,average,expected score 10 or more,2.709,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,share above 5%,expected score 10 or more,7.762,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,90th percentile,expected score 10 or more,4.734,
+PHQ-9,HS,"1 baseline, 1 follow-up",8,95th percentile,expected score 10 or more,5.417,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,average,all adults,0.195,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,share above 5%,all adults,0.034,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,average,expected score 10 or more,1.510,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,share above 5%,expected score 10 or more,0.402,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,90th percentile,expected score 10 or more,2.890,
+PHQ-9,HS,"1 baseline, 1 follow-up",9,95th percentile,expected score 10 or more,3.426,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,average,all adults,0.096,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,average,expected score 10 or more,0.795,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,90th percentile,expected score 10 or more,1.669,
+PHQ-9,HS,"1 baseline, 1 follow-up",10,95th percentile,expected score 10 or more,2.039,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,average,all adults,0.047,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,average,expected score 10 or more,0.407,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,90th percentile,expected score 10 or more,0.925,
+PHQ-9,HS,"1 baseline, 1 follow-up",11,95th percentile,expected score 10 or more,1.183,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,average,all adults,0.022,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,share above 5%,all adults,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,average,expected score 10 or more,0.200,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,share above 5%,expected score 10 or more,0.000,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,90th percentile,expected score 10 or more,0.484,
+PHQ-9,HS,"1 baseline, 1 follow-up",12,95th percentile,expected score 10 or more,0.651,
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,"largest, certified bound","central 99%, expected score 10 or more",12.487,attained 12.122
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,"largest, certified bound","central 99%, expected score 10 or more",9.880,attained 9.580
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,"largest, certified bound","central 99%, expected score 10 or more",8.173,attained 7.896
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,"largest, certified bound","central 99%, expected score 10 or more",6.435,attained 6.202
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,"largest, certified bound","central 99%, expected score 10 or more",4.784,attained 4.683
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,"largest, certified bound","central 99%, expected score 10 or more",3.885,attained 3.727
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,"largest, certified bound","central 99%, expected score 10 or more",2.932,attained 2.806
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,"largest, certified bound","central 99%, expected score 10 or more",2.108,attained 2.017
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,"largest, certified bound","central 99%, expected score 10 or more",1.624,attained 1.547
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,"largest, certified bound","central 99%, expected score 10 or more",1.171,attained 1.113
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,"largest, certified bound","central 99%, expected score 10 or more",0.798,attained 0.759
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,"largest, certified bound","central 99%, expected score 10 or more",24.411,attained 23.699
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,"largest, certified bound","central 99%, expected score 10 or more",20.178,attained 19.589
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,"largest, certified bound","central 99%, expected score 10 or more",16.761,attained 16.285
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,"largest, certified bound","central 99%, expected score 10 or more",13.738,attained 13.337
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,"largest, certified bound","central 99%, expected score 10 or more",10.692,attained 10.534
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,"largest, certified bound","central 99%, expected score 10 or more",8.682,attained 8.406
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,"largest, certified bound","central 99%, expected score 10 or more",6.822,attained 6.590
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,"largest, certified bound","central 99%, expected score 10 or more",5.127,attained 4.955
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,"largest, certified bound","central 99%, expected score 10 or more",3.928,attained 3.785
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,"largest, certified bound","central 99%, expected score 10 or more",2.946,attained 2.832
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,"largest, certified bound","central 99%, expected score 10 or more",2.099,attained 2.019
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,"largest, certified bound","central 99%, expected score 10 or more",1.536,attained 1.473
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,"largest, certified bound","central 99%, expected score 10 or more",1.096,attained 1.048
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,"largest, certified bound","central 99%, expected score 10 or more",0.737,attained 0.706
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,"largest, certified bound","central 99%, expected score 10 or more",0.514,attained 0.490
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,"largest, certified bound","central 99%, expected score 10 or more",19.144,attained 18.586
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,"largest, certified bound","central 99%, expected score 10 or more",12.618,attained 12.250
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,"largest, certified bound","central 99%, expected score 10 or more",9.252,attained 9.101
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,"largest, certified bound","central 99%, expected score 10 or more",6.820,attained 6.616
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,"largest, certified bound","central 99%, expected score 10 or more",3.869,attained 3.739
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,"largest, certified bound","central 99%, expected score 10 or more",2.651,attained 2.565
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,"largest, certified bound","central 99%, expected score 10 or more",1.740,attained 1.682
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,"largest, certified bound","central 99%, expected score 10 or more",0.828,attained 0.798
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,"largest, certified bound","central 99%, expected score 10 or more",29.095,attained 28.248
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,"largest, certified bound","central 99%, expected score 10 or more",25.032,attained 24.345
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,"largest, certified bound","central 99%, expected score 10 or more",21.517,attained 21.024
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,"largest, certified bound","central 99%, expected score 10 or more",18.957,attained 18.514
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,"largest, certified bound","central 99%, expected score 10 or more",15.664,attained 15.483
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,"largest, certified bound","central 99%, expected score 10 or more",13.303,attained 12.991
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,"largest, certified bound","central 99%, expected score 10 or more",11.476,attained 11.175
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,"largest, certified bound","central 99%, expected score 10 or more",9.292,attained 9.045
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,"largest, certified bound","central 99%, expected score 10 or more",7.573,attained 7.358
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,"largest, certified bound","central 99%, expected score 10 or more",6.374,attained 6.174
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,"largest, certified bound","central 99%, expected score 10 or more",4.982,attained 4.824
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,"largest, certified bound","central 99%, expected score 10 or more",3.927,attained 3.795
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,"largest, certified bound","central 99%, expected score 10 or more",3.221,attained 3.103
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,"largest, certified bound","central 99%, expected score 10 or more",2.421,attained 2.333
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,"largest, certified bound","central 99%, expected score 10 or more",1.841,attained 1.771
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,"largest, certified bound","central 99%, expected score 10 or more",1.470,attained 1.409
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,"largest, certified bound","central 99%, expected score 10 or more",1.059,attained 1.017
+PHQ-9,HS,"2 baselines, 1 follow-up",3,"largest, certified bound","central 99%, expected score 10 or more",28.741,attained 28.117
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,"largest, certified bound","central 99%, expected score 10 or more",24.831,attained 24.212
+PHQ-9,HS,"2 baselines, 1 follow-up",4,"largest, certified bound","central 99%, expected score 10 or more",21.908,attained 21.434
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,"largest, certified bound","central 99%, expected score 10 or more",18.787,attained 18.367
+PHQ-9,HS,"2 baselines, 1 follow-up",5,"largest, certified bound","central 99%, expected score 10 or more",15.557,attained 15.326
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,"largest, certified bound","central 99%, expected score 10 or more",13.574,attained 13.249
+PHQ-9,HS,"2 baselines, 1 follow-up",6,"largest, certified bound","central 99%, expected score 10 or more",11.318,attained 11.025
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,"largest, certified bound","central 99%, expected score 10 or more",9.136,attained 8.890
+PHQ-9,HS,"2 baselines, 1 follow-up",7,"largest, certified bound","central 99%, expected score 10 or more",7.718,attained 7.492
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,"largest, certified bound","central 99%, expected score 10 or more",6.240,attained 6.041
+PHQ-9,HS,"2 baselines, 1 follow-up",8,"largest, certified bound","central 99%, expected score 10 or more",4.856,attained 4.692
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,"largest, certified bound","central 99%, expected score 10 or more",3.995,attained 3.848
+PHQ-9,HS,"2 baselines, 1 follow-up",9,"largest, certified bound","central 99%, expected score 10 or more",3.125,attained 3.000
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,"largest, certified bound","central 99%, expected score 10 or more",2.335,attained 2.238
+PHQ-9,HS,"2 baselines, 1 follow-up",10,"largest, certified bound","central 99%, expected score 10 or more",1.868,attained 1.783
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,"largest, certified bound","central 99%, expected score 10 or more",1.410,attained 1.341
+PHQ-9,HS,"2 baselines, 1 follow-up",11,"largest, certified bound","central 99%, expected score 10 or more",1.008,attained 0.957
+PHQ-9,HS,"1 baseline, 1 follow-up",4,"largest, certified bound","central 99%, expected score 10 or more",25.836,attained 25.083
+PHQ-9,HS,"1 baseline, 1 follow-up",5,"largest, certified bound","central 99%, expected score 10 or more",20.397,attained 20.346
+PHQ-9,HS,"1 baseline, 1 follow-up",6,"largest, certified bound","central 99%, expected score 10 or more",16.361,attained 16.310
+PHQ-9,HS,"1 baseline, 1 follow-up",7,"largest, certified bound","central 99%, expected score 10 or more",10.836,attained 10.785
+PHQ-9,HS,"1 baseline, 1 follow-up",8,"largest, certified bound","central 99%, expected score 10 or more",8.300,attained 8.249
+PHQ-9,HS,"1 baseline, 1 follow-up",9,"largest, certified bound","central 99%, expected score 10 or more",6.172,attained 6.121
+PHQ-9,HS,"1 baseline, 1 follow-up",10,"largest, certified bound","central 99%, expected score 10 or more",3.574,attained 3.524
+PHQ-9,HS,"1 baseline, 1 follow-up",11,"largest, certified bound","central 99%, expected score 10 or more",2.563,attained 2.512
+PHQ-9,HS,"1 baseline, 1 follow-up",12,"largest, certified bound","central 99%, expected score 10 or more",1.759,attained 1.708
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,"largest, certified bound","central 99.9%, expected score 10 or more",13.560,attained 13.165
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,"largest, certified bound","central 99.9%, expected score 10 or more",9.903,attained 9.602
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,"largest, certified bound","central 99.9%, expected score 10 or more",8.700,attained 8.399
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,"largest, certified bound","central 99.9%, expected score 10 or more",7.224,attained 6.966
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,"largest, certified bound","central 99.9%, expected score 10 or more",4.838,attained 4.737
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,"largest, certified bound","central 99.9%, expected score 10 or more",4.261,attained 4.090
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,"largest, certified bound","central 99.9%, expected score 10 or more",3.426,attained 3.285
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,"largest, certified bound","central 99.9%, expected score 10 or more",2.188,attained 2.077
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,"largest, certified bound","central 99.9%, expected score 10 or more",1.847,attained 1.763
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,"largest, certified bound","central 99.9%, expected score 10 or more",1.436,attained 1.370
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,"largest, certified bound","central 99.9%, expected score 10 or more",0.853,attained 0.803
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,"largest, certified bound","central 99.9%, expected score 10 or more",25.789,attained 25.037
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,"largest, certified bound","central 99.9%, expected score 10 or more",20.263,attained 19.672
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,"largest, certified bound","central 99.9%, expected score 10 or more",17.378,attained 16.872
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,"largest, certified bound","central 99.9%, expected score 10 or more",14.913,attained 14.478
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,"largest, certified bound","central 99.9%, expected score 10 or more",10.999,attained 10.678
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,"largest, certified bound","central 99.9%, expected score 10 or more",9.229,attained 8.928
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,"largest, certified bound","central 99.9%, expected score 10 or more",7.660,attained 7.404
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,"largest, certified bound","central 99.9%, expected score 10 or more",5.300,attained 5.102
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,"largest, certified bound","central 99.9%, expected score 10 or more",4.307,attained 4.151
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,"largest, certified bound","central 99.9%, expected score 10 or more",3.447,attained 3.318
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,"largest, certified bound","central 99.9%, expected score 10 or more",2.227,attained 2.128
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,"largest, certified bound","central 99.9%, expected score 10 or more",1.750,attained 1.680
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,"largest, certified bound","central 99.9%, expected score 10 or more",1.348,attained 1.292
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,"largest, certified bound","central 99.9%, expected score 10 or more",0.808,attained 0.768
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,"largest, certified bound","central 99.9%, expected score 10 or more",0.614,attained 0.587
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,"largest, certified bound","central 99.9%, expected score 10 or more",21.180,attained 20.564
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,"largest, certified bound","central 99.9%, expected score 10 or more",12.618,attained 12.250
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,"largest, certified bound","central 99.9%, expected score 10 or more",9.769,attained 9.488
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,"largest, certified bound","central 99.9%, expected score 10 or more",8.013,attained 7.797
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,"largest, certified bound","central 99.9%, expected score 10 or more",3.878,attained 3.739
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,"largest, certified bound","central 99.9%, expected score 10 or more",2.903,attained 2.801
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,"largest, certified bound","central 99.9%, expected score 10 or more",2.223,attained 2.156
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,"largest, certified bound","central 99.9%, expected score 10 or more",0.833,attained 0.804
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,"largest, certified bound","central 99.9%, expected score 10 or more",30.628,attained 29.736
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,"largest, certified bound","central 99.9%, expected score 10 or more",25.134,attained 24.402
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,"largest, certified bound","central 99.9%, expected score 10 or more",21.940,attained 21.371
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,"largest, certified bound","central 99.9%, expected score 10 or more",20.367,attained 19.904
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,"largest, certified bound","central 99.9%, expected score 10 or more",15.973,attained 15.613
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,"largest, certified bound","central 99.9%, expected score 10 or more",13.749,attained 13.407
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,"largest, certified bound","central 99.9%, expected score 10 or more",12.639,attained 12.328
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,"largest, certified bound","central 99.9%, expected score 10 or more",9.491,attained 9.218
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,"largest, certified bound","central 99.9%, expected score 10 or more",7.977,attained 7.742
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,"largest, certified bound","central 99.9%, expected score 10 or more",7.232,attained 7.027
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,"largest, certified bound","central 99.9%, expected score 10 or more",5.184,attained 4.996
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,"largest, certified bound","central 99.9%, expected score 10 or more",4.236,attained 4.092
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,"largest, certified bound","central 99.9%, expected score 10 or more",3.783,attained 3.664
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,"largest, certified bound","central 99.9%, expected score 10 or more",2.580,attained 2.471
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,"largest, certified bound","central 99.9%, expected score 10 or more",2.046,attained 1.967
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,"largest, certified bound","central 99.9%, expected score 10 or more",1.798,attained 1.737
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,"largest, certified bound","central 99.9%, expected score 10 or more",1.162,attained 1.108
+PHQ-9,HS,"2 baselines, 1 follow-up",3,"largest, certified bound","central 99.9%, expected score 10 or more",30.102,attained 29.457
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,"largest, certified bound","central 99.9%, expected score 10 or more",24.933,attained 24.217
+PHQ-9,HS,"2 baselines, 1 follow-up",4,"largest, certified bound","central 99.9%, expected score 10 or more",22.656,attained 22.141
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,"largest, certified bound","central 99.9%, expected score 10 or more",20.078,attained 19.627
+PHQ-9,HS,"2 baselines, 1 follow-up",5,"largest, certified bound","central 99.9%, expected score 10 or more",15.799,attained 15.373
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,"largest, certified bound","central 99.9%, expected score 10 or more",14.279,attained 13.930
+PHQ-9,HS,"2 baselines, 1 follow-up",6,"largest, certified bound","central 99.9%, expected score 10 or more",12.392,attained 12.077
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,"largest, certified bound","central 99.9%, expected score 10 or more",9.238,attained 8.976
+PHQ-9,HS,"2 baselines, 1 follow-up",7,"largest, certified bound","central 99.9%, expected score 10 or more",8.304,attained 8.051
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,"largest, certified bound","central 99.9%, expected score 10 or more",7.043,attained 6.817
+PHQ-9,HS,"2 baselines, 1 follow-up",8,"largest, certified bound","central 99.9%, expected score 10 or more",4.968,attained 4.793
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,"largest, certified bound","central 99.9%, expected score 10 or more",4.410,attained 4.247
+PHQ-9,HS,"2 baselines, 1 follow-up",9,"largest, certified bound","central 99.9%, expected score 10 or more",3.651,attained 3.508
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,"largest, certified bound","central 99.9%, expected score 10 or more",2.436,attained 2.325
+PHQ-9,HS,"2 baselines, 1 follow-up",10,"largest, certified bound","central 99.9%, expected score 10 or more",2.125,attained 2.031
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,"largest, certified bound","central 99.9%, expected score 10 or more",1.716,attained 1.634
+PHQ-9,HS,"2 baselines, 1 follow-up",11,"largest, certified bound","central 99.9%, expected score 10 or more",1.077,attained 1.018
+PHQ-9,HS,"1 baseline, 1 follow-up",4,"largest, certified bound","central 99.9%, expected score 10 or more",25.836,attained 25.083
+PHQ-9,HS,"1 baseline, 1 follow-up",5,"largest, certified bound","central 99.9%, expected score 10 or more",20.903,attained 20.853
+PHQ-9,HS,"1 baseline, 1 follow-up",6,"largest, certified bound","central 99.9%, expected score 10 or more",18.282,attained 18.231
+PHQ-9,HS,"1 baseline, 1 follow-up",7,"largest, certified bound","central 99.9%, expected score 10 or more",10.836,attained 10.785
+PHQ-9,HS,"1 baseline, 1 follow-up",8,"largest, certified bound","central 99.9%, expected score 10 or more",8.763,attained 8.712
+PHQ-9,HS,"1 baseline, 1 follow-up",9,"largest, certified bound","central 99.9%, expected score 10 or more",7.311,attained 7.261
+PHQ-9,HS,"1 baseline, 1 follow-up",10,"largest, certified bound","central 99.9%, expected score 10 or more",3.579,attained 3.529
+PHQ-9,HS,"1 baseline, 1 follow-up",11,"largest, certified bound","central 99.9%, expected score 10 or more",2.821,attained 2.770
+PHQ-9,HS,"1 baseline, 1 follow-up",12,"largest, certified bound","central 99.9%, expected score 10 or more",2.238,attained 2.187
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,detection,expected score 11 to 3,96.387,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,detection,expected score 11 to 3,94.672,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,detection,expected score 11 to 3,92.297,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,detection,expected score 11 to 3,89.088,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,detection,expected score 11 to 3,84.893,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,detection,expected score 11 to 3,79.618,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,detection,expected score 11 to 3,73.229,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,detection,expected score 11 to 3,65.824,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,detection,expected score 11 to 3,57.646,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,detection,expected score 11 to 3,49.028,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,detection,expected score 11 to 3,40.398,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,detection,expected score 11 to 3,99.032,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,detection,expected score 11 to 3,98.366,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,detection,expected score 11 to 3,97.311,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,detection,expected score 11 to 3,95.690,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,detection,expected score 11 to 3,93.288,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,detection,expected score 11 to 3,89.883,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,detection,expected score 11 to 3,85.268,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,detection,expected score 11 to 3,79.318,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,detection,expected score 11 to 3,72.057,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,detection,expected score 11 to 3,63.678,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,detection,expected score 11 to 3,54.552,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,detection,expected score 11 to 3,45.191,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,detection,expected score 11 to 3,36.130,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,detection,expected score 11 to 3,27.847,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,detection,expected score 11 to 3,20.690,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,detection,expected score 11 to 3,93.844,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,detection,expected score 11 to 3,88.910,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,detection,expected score 11 to 3,81.433,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,detection,expected score 11 to 3,71.201,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,detection,expected score 11 to 3,58.695,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,detection,expected score 11 to 3,45.245,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,detection,expected score 11 to 3,32.398,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,detection,expected score 11 to 3,21.464,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,detection,expected score 11 to 3,96.689,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,detection,expected score 11 to 3,95.217,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,detection,expected score 11 to 3,93.235,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,detection,expected score 11 to 3,90.643,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,detection,expected score 11 to 3,87.342,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,detection,expected score 11 to 3,83.275,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,detection,expected score 11 to 3,78.428,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,detection,expected score 11 to 3,72.827,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,detection,expected score 11 to 3,66.591,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,detection,expected score 11 to 3,59.879,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,detection,expected score 11 to 3,52.886,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,detection,expected score 11 to 3,45.849,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,detection,expected score 11 to 3,39.000,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,detection,expected score 11 to 3,32.522,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,detection,expected score 11 to 3,26.599,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,detection,expected score 11 to 3,21.333,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,detection,expected score 11 to 3,16.779,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3,detection,expected score 11 to 3,98.012,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,detection,expected score 11 to 3,97.014,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4,detection,expected score 11 to 3,95.590,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,detection,expected score 11 to 3,93.596,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5,detection,expected score 11 to 3,90.881,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,detection,expected score 11 to 3,87.304,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6,detection,expected score 11 to 3,82.731,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,detection,expected score 11 to 3,77.100,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7,detection,expected score 11 to 3,70.456,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,detection,expected score 11 to 3,62.925,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8,detection,expected score 11 to 3,54.772,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,detection,expected score 11 to 3,46.365,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9,detection,expected score 11 to 3,38.085,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,detection,expected score 11 to 3,30.313,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10,detection,expected score 11 to 3,23.374,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,detection,expected score 11 to 3,17.446,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",11,detection,expected score 11 to 3,12.604,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",4,detection,expected score 11 to 3,92.952,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",5,detection,expected score 11 to 3,87.576,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",6,detection,expected score 11 to 3,79.611,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",7,detection,expected score 11 to 3,68.976,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",8,detection,expected score 11 to 3,56.423,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",9,detection,expected score 11 to 3,43.204,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",10,detection,expected score 11 to 3,30.785,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",11,detection,expected score 11 to 3,20.430,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",12,detection,expected score 11 to 3,12.612,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,detection,expected score 11 to 6,66.952,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,detection,expected score 11 to 6,59.818,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,detection,expected score 11 to 6,52.242,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,detection,expected score 11 to 6,44.493,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,detection,expected score 11 to 6,36.888,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,detection,expected score 11 to 6,29.747,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,detection,expected score 11 to 6,23.303,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,detection,expected score 11 to 6,17.727,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,detection,expected score 11 to 6,13.104,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,detection,expected score 11 to 6,9.410,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,detection,expected score 11 to 6,6.568,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,detection,expected score 11 to 6,82.937,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,detection,expected score 11 to 6,77.140,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,detection,expected score 11 to 6,70.296,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,detection,expected score 11 to 6,62.577,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,detection,expected score 11 to 6,54.271,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,detection,expected score 11 to 6,45.771,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,detection,expected score 11 to 6,37.481,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,detection,expected score 11 to 6,29.770,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,detection,expected score 11 to 6,22.934,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,detection,expected score 11 to 6,17.135,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,detection,expected score 11 to 6,12.420,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,detection,expected score 11 to 6,8.746,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,detection,expected score 11 to 6,5.987,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,detection,expected score 11 to 6,3.986,1585 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,detection,expected score 11 to 6,2.587,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,detection,expected score 11 to 6,66.448,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,detection,expected score 11 to 6,54.360,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,detection,expected score 11 to 6,41.832,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,detection,expected score 11 to 6,30.111,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,detection,expected score 11 to 6,20.200,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,detection,expected score 11 to 6,12.668,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,detection,expected score 11 to 6,7.426,1585 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,detection,expected score 11 to 6,4.065,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,detection,expected score 11 to 6,77.152,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,detection,expected score 11 to 6,71.758,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,detection,expected score 11 to 6,65.812,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,detection,expected score 11 to 6,59.455,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,detection,expected score 11 to 6,52.846,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,detection,expected score 11 to 6,46.192,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,detection,expected score 11 to 6,39.688,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,detection,expected score 11 to 6,33.496,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,detection,expected score 11 to 6,27.776,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,detection,expected score 11 to 6,22.632,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,detection,expected score 11 to 6,18.112,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,detection,expected score 11 to 6,14.247,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,detection,expected score 11 to 6,11.019,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,detection,expected score 11 to 6,8.376,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,detection,expected score 11 to 6,6.263,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,detection,expected score 11 to 6,4.611,1585 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,detection,expected score 11 to 6,3.337,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3,detection,expected score 11 to 6,79.333,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,detection,expected score 11 to 6,74.017,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4,detection,expected score 11 to 6,67.989,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,detection,expected score 11 to 6,61.351,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5,detection,expected score 11 to 6,54.287,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,detection,expected score 11 to 6,47.048,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6,detection,expected score 11 to 6,39.870,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,detection,expected score 11 to 6,33.007,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7,detection,expected score 11 to 6,26.690,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,detection,expected score 11 to 6,21.063,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8,detection,expected score 11 to 6,16.221,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,detection,expected score 11 to 6,12.201,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9,detection,expected score 11 to 6,8.960,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,detection,expected score 11 to 6,6.426,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10,detection,expected score 11 to 6,4.510,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,detection,expected score 11 to 6,3.095,1585 people
+PHQ-9,HS,"2 baselines, 1 follow-up",11,detection,expected score 11 to 6,2.077,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",4,detection,expected score 11 to 6,67.481,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",5,detection,expected score 11 to 6,56.031,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",6,detection,expected score 11 to 6,44.027,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",7,detection,expected score 11 to 6,32.566,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",8,detection,expected score 11 to 6,22.693,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",9,detection,expected score 11 to 6,14.876,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",10,detection,expected score 11 to 6,9.162,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",11,detection,expected score 11 to 6,5.342,1585 people
+PHQ-9,HS,"1 baseline, 1 follow-up",12,detection,expected score 11 to 6,2.945,1585 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3,detection,expected score 15 to 5,98.324,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",3.5,detection,expected score 15 to 5,97.575,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4,detection,expected score 15 to 5,96.542,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",4.5,detection,expected score 15 to 5,95.134,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,detection,expected score 15 to 5,93.256,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5.5,detection,expected score 15 to 5,90.813,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6,detection,expected score 15 to 5,87.694,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",6.5,detection,expected score 15 to 5,83.815,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7,detection,expected score 15 to 5,79.135,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",7.5,detection,expected score 15 to 5,73.632,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",8,detection,expected score 15 to 5,67.364,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3,detection,expected score 15 to 5,99.715,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",3.5,detection,expected score 15 to 5,99.526,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4,detection,expected score 15 to 5,99.226,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",4.5,detection,expected score 15 to 5,98.761,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5,detection,expected score 15 to 5,98.053,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",5.5,detection,expected score 15 to 5,97.008,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6,detection,expected score 15 to 5,95.505,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",6.5,detection,expected score 15 to 5,93.403,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7,detection,expected score 15 to 5,90.561,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",7.5,detection,expected score 15 to 5,86.846,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8,detection,expected score 15 to 5,82.159,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",8.5,detection,expected score 15 to 5,76.473,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9,detection,expected score 15 to 5,69.843,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",9.5,detection,expected score 15 to 5,62.418,706 people
+PHQ-9,HS,"2 baselines, mean of 2 follow-ups",10,detection,expected score 15 to 5,54.460,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",3,detection,expected score 15 to 5,96.697,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",4,detection,expected score 15 to 5,94.160,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",5,detection,expected score 15 to 5,90.210,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",6,detection,expected score 15 to 5,84.428,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",7,detection,expected score 15 to 5,76.519,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",8,detection,expected score 15 to 5,66.656,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",9,detection,expected score 15 to 5,55.312,706 people
+PHQ-9,HS,"1 baseline, both of 2 follow-ups",10,detection,expected score 15 to 5,43.334,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3,detection,expected score 15 to 5,98.657,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",3.5,detection,expected score 15 to 5,98.075,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4,detection,expected score 15 to 5,97.283,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",4.5,detection,expected score 15 to 5,96.225,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5,detection,expected score 15 to 5,94.834,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",5.5,detection,expected score 15 to 5,93.046,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6,detection,expected score 15 to 5,90.795,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",6.5,detection,expected score 15 to 5,88.014,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7,detection,expected score 15 to 5,84.664,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",7.5,detection,expected score 15 to 5,80.724,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8,detection,expected score 15 to 5,76.186,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",8.5,detection,expected score 15 to 5,71.096,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9,detection,expected score 15 to 5,65.529,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",9.5,detection,expected score 15 to 5,59.576,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10,detection,expected score 15 to 5,53.382,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",10.5,detection,expected score 15 to 5,47.101,706 people
+PHQ-9,HS,"1 baseline, mean of 2 follow-ups",11,detection,expected score 15 to 5,40.879,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3,detection,expected score 15 to 5,99.116,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",3.5,detection,expected score 15 to 5,98.707,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4,detection,expected score 15 to 5,98.134,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",4.5,detection,expected score 15 to 5,97.338,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5,detection,expected score 15 to 5,96.253,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",5.5,detection,expected score 15 to 5,94.804,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6,detection,expected score 15 to 5,92.898,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",6.5,detection,expected score 15 to 5,90.445,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7,detection,expected score 15 to 5,87.368,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",7.5,detection,expected score 15 to 5,83.586,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8,detection,expected score 15 to 5,79.062,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",8.5,detection,expected score 15 to 5,73.809,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9,detection,expected score 15 to 5,67.865,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",9.5,detection,expected score 15 to 5,61.347,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10,detection,expected score 15 to 5,54.436,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",10.5,detection,expected score 15 to 5,47.322,706 people
+PHQ-9,HS,"2 baselines, 1 follow-up",11,detection,expected score 15 to 5,40.243,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",4,detection,expected score 15 to 5,96.555,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",5,detection,expected score 15 to 5,94.019,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",6,detection,expected score 15 to 5,90.102,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",7,detection,expected score 15 to 5,84.392,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",8,detection,expected score 15 to 5,76.752,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",9,detection,expected score 15 to 5,67.237,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",10,detection,expected score 15 to 5,56.261,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",11,detection,expected score 15 to 5,44.750,706 people
+PHQ-9,HS,"1 baseline, 1 follow-up",12,detection,expected score 15 to 5,33.614,706 people
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,"largest, certified bound",central 99%,4.784,attained 4.683
+PHQ-9,HS,"2 baselines, both of 2 follow-ups",5,"largest, certified bound",central 99.9%,4.838,attained 4.737

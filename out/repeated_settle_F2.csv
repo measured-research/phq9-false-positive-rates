@@ -1,0 +1,11 @@
+scale,model,design,threshold,quantity,people,value_pct,note
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,average,all adults,0.237,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,share above 5%,all adults,0.000,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,average,expected score 10 or more,1.295,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,share above 5%,expected score 10 or more,0.000,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,90th percentile,expected score 10 or more,1.578,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,95th percentile,expected score 10 or more,1.604,
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,"largest, certified bound","central 99%, expected score 10 or more",1.730,attained 1.630
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,"largest, certified bound","central 99.9%, expected score 10 or more",1.730,attained 1.630
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,"largest, certified bound",central 99%,1.730,attained 1.630
+PHQ-9,F2,"2 baselines, both of 2 follow-ups",5,"largest, certified bound",central 99.9%,1.730,attained 1.630

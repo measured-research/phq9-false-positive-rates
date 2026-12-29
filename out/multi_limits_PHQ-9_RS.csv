@@ -1,0 +1,173 @@
+scale,model,kind,rule,region,certified_limit_pct,value_pct,person,note
+PHQ-9,RS,limit,drop 5,central 95%,18.375,18.325,1.77 -2.34 | expected 12.5,boxes 15055 tolerance 0.05
+PHQ-9,RS,limit,either way 5,central 95%,36.750,36.650,,
+PHQ-9,RS,limit,drop 6,central 95%,13.507,13.456,1.77 -2.34 | expected 12.5,boxes 10291 tolerance 0.05
+PHQ-9,RS,limit,either way 6,central 95%,27.013,26.913,,
+PHQ-9,RS,limit,drop 7,central 95%,9.594,9.544,1.77 -2.34 | expected 12.5,boxes 7197 tolerance 0.05
+PHQ-9,RS,limit,either way 7,central 95%,19.188,19.088,,
+PHQ-9,RS,limit,drop 8,central 95%,6.580,6.530,1.77 -2.34 | expected 12.5,boxes 4957 tolerance 0.05
+PHQ-9,RS,limit,either way 8,central 95%,13.159,13.059,,
+PHQ-9,RS,limit,drop 9,central 95%,4.351,4.301,1.77 -2.34 | expected 12.5,boxes 3537 tolerance 0.05
+PHQ-9,RS,limit,either way 9,central 95%,8.702,8.601,,
+PHQ-9,RS,limit,drop 10,central 95%,2.773,2.722,1.77 -2.34 | expected 12.5,boxes 2417 tolerance 0.05
+PHQ-9,RS,limit,either way 10,central 95%,5.545,5.444,,
+PHQ-9,RS,limit,drop 11,central 95%,1.704,1.654,1.77 -2.34 | expected 12.5,boxes 1653 tolerance 0.05
+PHQ-9,RS,limit,either way 11,central 95%,3.408,3.307,,
+PHQ-9,RS,limit,drop 12,central 95%,1.012,0.962,1.77 -2.34 | expected 12.5,boxes 1117 tolerance 0.05
+PHQ-9,RS,limit,either way 12,central 95%,2.023,1.923,,
+PHQ-9,RS,threshold,smallest drop within 5%,central 95%,,9,,
+PHQ-9,RS,threshold,smallest either way within 5%,central 95%,,11,,
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 0.1%",central 95%,72.420,72.220,0.55 -2.35 | expected 1.9,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 0.1%",central 95%,5.359,5.158,0.55 -2.35 | expected 1.9,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 13, score reused, chance of enrolling at least 0.1%",central 95%,1.619,1.419,0.93 -2.43 | expected 3.6,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 10%",central 95%,28.323,28.126,1.19 -2.45 | expected 5.6,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 10, score reused, chance of enrolling at least 10%",central 95%,11.219,11.022,1.19 -2.45 | expected 5.6,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 11, score reused, chance of enrolling at least 10%",central 95%,5.915,5.715,1.19 -2.45 | expected 5.6,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 10%",central 95%,2.996,2.796,1.19 -2.45 | expected 5.6,tolerance 0.2
+PHQ-9,RS,limit,drop 5,central 99%,19.422,19.391,1.78 -3.02 | expected 12.6,boxes 19249 tolerance 0.05
+PHQ-9,RS,limit,either way 5,central 99%,38.844,38.782,,
+PHQ-9,RS,limit,drop 6,central 99%,14.567,14.536,1.79 -3.02 | expected 12.6,boxes 12839 tolerance 0.05
+PHQ-9,RS,limit,either way 6,central 99%,29.134,29.073,,
+PHQ-9,RS,limit,drop 7,central 99%,10.569,10.539,1.79 -3.02 | expected 12.6,boxes 9329 tolerance 0.05
+PHQ-9,RS,limit,either way 7,central 99%,21.138,21.077,,
+PHQ-9,RS,limit,drop 8,central 99%,7.446,7.416,1.79 -3.02 | expected 12.6,boxes 6459 tolerance 0.05
+PHQ-9,RS,limit,either way 8,central 99%,14.892,14.831,,
+PHQ-9,RS,limit,drop 9,central 99%,5.066,5.036,1.79 -3.02 | expected 12.7,boxes 4473 tolerance 0.05
+PHQ-9,RS,limit,either way 9,central 99%,10.132,10.072,,
+PHQ-9,RS,limit,drop 10,central 99%,3.321,3.290,1.79 -3.01 | expected 12.7,boxes 3221 tolerance 0.05
+PHQ-9,RS,limit,either way 10,central 99%,6.642,6.580,,
+PHQ-9,RS,limit,drop 11,central 99%,2.111,2.081,1.79 -3.01 | expected 12.7,boxes 2159 tolerance 0.05
+PHQ-9,RS,limit,either way 11,central 99%,4.222,4.161,,
+PHQ-9,RS,limit,drop 12,central 99%,1.292,1.261,1.79 -3.01 | expected 12.7,boxes 1483 tolerance 0.05
+PHQ-9,RS,limit,either way 12,central 99%,2.584,2.523,,
+PHQ-9,RS,threshold,smallest drop within 5%,central 99%,,10,,
+PHQ-9,RS,threshold,smallest either way within 5%,central 99%,,11,,
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 0.1%",central 99%,73.681,73.480,0.55 -2.87 | expected 1.8,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 0.1%",central 99%,7.451,7.251,0.55 -2.87 | expected 1.8,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 13, score reused, chance of enrolling at least 0.1%",central 99%,2.036,1.836,0.97 -2.98 | expected 3.8,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 10%",central 99%,30.842,30.643,1.20 -3.02 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 10, score reused, chance of enrolling at least 10%",central 99%,13.333,13.133,1.20 -3.02 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 11, score reused, chance of enrolling at least 10%",central 99%,7.358,7.158,1.20 -3.02 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 10%",central 99%,3.873,3.673,1.20 -3.02 | expected 5.5,tolerance 0.2
+PHQ-9,RS,limit,drop 5,central 99.9%,20.207,20.176,1.79 -3.72 | expected 12.6,boxes 23901 tolerance 0.05
+PHQ-9,RS,limit,either way 5,central 99.9%,40.414,40.353,,
+PHQ-9,RS,limit,drop 6,central 99.9%,15.415,15.384,1.79 -3.72 | expected 12.7,boxes 15259 tolerance 0.05
+PHQ-9,RS,limit,either way 6,central 99.9%,30.830,30.769,,
+PHQ-9,RS,limit,drop 7,central 99.9%,11.268,11.237,1.79 -3.72 | expected 12.6,boxes 12339 tolerance 0.05
+PHQ-9,RS,limit,either way 7,central 99.9%,22.536,22.474,,
+PHQ-9,RS,limit,drop 8,central 99.9%,8.135,8.104,1.79 -3.72 | expected 12.7,boxes 7929 tolerance 0.05
+PHQ-9,RS,limit,either way 8,central 99.9%,16.270,16.209,,
+PHQ-9,RS,limit,drop 9,central 99.9%,5.670,5.639,1.79 -3.72 | expected 12.7,boxes 5401 tolerance 0.05
+PHQ-9,RS,limit,either way 9,central 99.9%,11.340,11.278,,
+PHQ-9,RS,limit,drop 10,central 99.9%,3.754,3.723,1.79 -3.72 | expected 12.7,boxes 4203 tolerance 0.05
+PHQ-9,RS,limit,either way 10,central 99.9%,7.508,7.447,,
+PHQ-9,RS,limit,drop 11,central 99.9%,2.471,2.441,1.79 -3.72 | expected 12.7,boxes 2711 tolerance 0.05
+PHQ-9,RS,limit,either way 11,central 99.9%,4.942,4.882,,
+PHQ-9,RS,limit,drop 12,central 99.9%,1.560,1.529,1.80 -3.72 | expected 12.7,boxes 1857 tolerance 0.05
+PHQ-9,RS,limit,either way 12,central 99.9%,3.120,3.059,,
+PHQ-9,RS,threshold,smallest drop within 5%,central 99.9%,,10,,
+PHQ-9,RS,threshold,smallest either way within 5%,central 99.9%,,11,,
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 0.1%",central 99.9%,74.928,74.727,0.56 -3.47 | expected 1.7,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 0.1%",central 99.9%,10.543,10.343,0.56 -3.47 | expected 1.7,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 13, score reused, chance of enrolling at least 0.1%",central 99.9%,2.450,2.249,1.01 -3.61 | expected 3.9,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 8, score reused, chance of enrolling at least 10%",central 99.9%,33.070,32.870,1.20 -3.65 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 10, score reused, chance of enrolling at least 10%",central 99.9%,15.172,14.971,1.20 -3.65 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 11, score reused, chance of enrolling at least 10%",central 99.9%,8.858,8.658,1.20 -3.65 | expected 5.5,tolerance 0.2
+PHQ-9,RS,enrolled,"drop 12, score reused, chance of enrolling at least 10%",central 99.9%,4.910,4.710,1.20 -3.65 | expected 5.5,tolerance 0.2
+PHQ-9,RS,limit,drop 5,central 99.9999%,21.199,21.149,1.79 -5.18 | expected 12.6,boxes 39829 tolerance 0.05
+PHQ-9,RS,limit,either way 5,central 99.9999%,42.398,42.298,,
+PHQ-9,RS,limit,drop 6,central 99.9999%,16.974,16.923,1.80 -5.18 | expected 12.7,boxes 17177 tolerance 0.05
+PHQ-9,RS,limit,either way 6,central 99.9999%,33.947,33.847,,
+PHQ-9,RS,limit,drop 7,central 99.9999%,11.755,11.704,1.79 -5.01 | expected 12.5,boxes 70641 tolerance 0.05
+PHQ-9,RS,limit,either way 7,central 99.9999%,23.509,23.408,,
+PHQ-9,RS,limit,drop 8,central 99.9999%,9.047,8.997,1.79 -5.18 | expected 12.6,boxes 13871 tolerance 0.05
+PHQ-9,RS,limit,either way 8,central 99.9999%,18.094,17.993,,
+PHQ-9,RS,limit,drop 9,central 99.9999%,6.740,6.690,1.80 -5.18 | expected 12.7,boxes 7293 tolerance 0.05
+PHQ-9,RS,limit,either way 9,central 99.9999%,13.479,13.379,,
+PHQ-9,RS,limit,drop 10,central 99.9999%,4.149,4.098,1.79 -5.18 | expected 12.5,boxes 13597 tolerance 0.05
+PHQ-9,RS,limit,either way 10,central 99.9999%,8.297,8.196,,
+PHQ-9,RS,limit,drop 11,central 99.9999%,2.992,2.942,1.80 -5.18 | expected 12.6,boxes 4987 tolerance 0.05
+PHQ-9,RS,limit,either way 11,central 99.9999%,5.984,5.883,,
+PHQ-9,RS,limit,drop 12,central 99.9999%,2.065,2.014,1.80 -5.18 | expected 12.7,boxes 2865 tolerance 0.05
+PHQ-9,RS,limit,either way 12,central 99.9999%,4.129,4.028,,
+PHQ-9,RS,threshold,smallest drop within 5%,central 99.9999%,,10,,
+PHQ-9,RS,threshold,smallest either way within 5%,central 99.9999%,,12,,
+PHQ-9,RS,average,enrolls at 10 or more,adults,,8.056,,difference between two samples 0.000
+PHQ-9,RS,average,scores 0,adults,,30.516,,difference between two samples 0.000
+PHQ-9,RS,average,"enrolled, false 50% response, score reused",adults,,9.022,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 5: average, adults",adults,,2.876,,difference between two samples 0.000
+PHQ-9,RS,average,drop 5: share of adults above 5%,adults,,21.416,,difference between two samples 0.006
+PHQ-9,RS,average,"drop 5: average, enrolling, fresh baseline",adults,,11.704,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 5: share of enrolling adults above 5%, fresh baseline",adults,,92.643,,difference between two samples 0.003
+PHQ-9,RS,average,"drop 5: average, enrolling, score reused",adults,,20.089,,difference between two samples 0.000
+PHQ-9,RS,average,either way 5: share of adults above 5%,adults,,31.896,,difference between two samples 0.002
+PHQ-9,RS,average,"drop 6: average, adults",adults,,1.575,,difference between two samples 0.000
+PHQ-9,RS,average,drop 6: share of adults above 5%,adults,,12.097,,difference between two samples 0.004
+PHQ-9,RS,average,"drop 6: average, enrolling, fresh baseline",adults,,7.519,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 6: share of enrolling adults above 5%, fresh baseline",adults,,76.548,,difference between two samples 0.019
+PHQ-9,RS,average,"drop 6: average, enrolling, score reused",adults,,13.469,,difference between two samples 0.000
+PHQ-9,RS,average,either way 6: share of adults above 5%,adults,,20.438,,difference between two samples 0.006
+PHQ-9,RS,average,"drop 7: average, adults",adults,,0.850,,difference between two samples 0.000
+PHQ-9,RS,average,drop 7: share of adults above 5%,adults,,5.485,,difference between two samples 0.001
+PHQ-9,RS,average,"drop 7: average, enrolling, fresh baseline",adults,,4.628,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 7: share of enrolling adults above 5%, fresh baseline",adults,,45.254,,difference between two samples 0.004
+PHQ-9,RS,average,"drop 7: average, enrolling, score reused",adults,,8.529,,difference between two samples 0.000
+PHQ-9,RS,average,either way 7: share of adults above 5%,adults,,12.480,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 8: average, adults",adults,,0.455,,difference between two samples 0.000
+PHQ-9,RS,average,drop 8: share of adults above 5%,adults,,1.202,,difference between two samples 0.001
+PHQ-9,RS,average,"drop 8: average, enrolling, fresh baseline",adults,,2.741,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 8: share of enrolling adults above 5%, fresh baseline",adults,,11.354,,difference between two samples 0.019
+PHQ-9,RS,average,"drop 8: average, enrolling, score reused",adults,,5.093,,difference between two samples 0.000
+PHQ-9,RS,average,either way 8: share of adults above 5%,adults,,6.653,,difference between two samples 0.001
+PHQ-9,RS,average,"drop 9: average, adults",adults,,0.239,,difference between two samples 0.000
+PHQ-9,RS,average,drop 9: share of adults above 5%,adults,,0.019,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 9: average, enrolling, fresh baseline",adults,,1.558,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 9: share of enrolling adults above 5%, fresh baseline",adults,,0.188,,difference between two samples 0.004
+PHQ-9,RS,average,"drop 9: average, enrolling, score reused",adults,,2.865,,difference between two samples 0.000
+PHQ-9,RS,average,either way 9: share of adults above 5%,adults,,2.370,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 10: average, adults",adults,,0.122,,difference between two samples 0.000
+PHQ-9,RS,average,drop 10: share of adults above 5%,adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 10: average, enrolling, fresh baseline",adults,,0.849,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 10: share of enrolling adults above 5%, fresh baseline",adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 10: average, enrolling, score reused",adults,,1.512,,difference between two samples 0.000
+PHQ-9,RS,average,either way 10: share of adults above 5%,adults,,0.277,,difference between two samples 0.002
+PHQ-9,RS,average,"drop 11: average, adults",adults,,0.061,,difference between two samples 0.000
+PHQ-9,RS,average,drop 11: share of adults above 5%,adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 11: average, enrolling, fresh baseline",adults,,0.446,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 11: share of enrolling adults above 5%, fresh baseline",adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 11: average, enrolling, score reused",adults,,0.752,,difference between two samples 0.000
+PHQ-9,RS,average,either way 11: share of adults above 5%,adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 12: average, adults",adults,,0.029,,difference between two samples 0.000
+PHQ-9,RS,average,drop 12: share of adults above 5%,adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 12: average, enrolling, fresh baseline",adults,,0.224,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 12: share of enrolling adults above 5%, fresh baseline",adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,average,"drop 12: average, enrolling, score reused",adults,,0.362,,difference between two samples 0.000
+PHQ-9,RS,average,either way 12: share of adults above 5%,adults,,0.000,,difference between two samples 0.000
+PHQ-9,RS,power,"drop 7, true change in expected score 10 to 5",most typical people,,33.514,,
+PHQ-9,RS,power,"drop 8, true change in expected score 10 to 5",most typical people,,23.825,,
+PHQ-9,RS,power,"drop 9, true change in expected score 10 to 5",most typical people,,15.895,,
+PHQ-9,RS,power,"drop 10, true change in expected score 10 to 5",most typical people,,9.914,,
+PHQ-9,RS,power,"drop 11, true change in expected score 10 to 5",most typical people,,5.761,,
+PHQ-9,RS,power,"drop 12, true change in expected score 10 to 5",most typical people,,3.108,,
+PHQ-9,RS,power,"drop 13, true change in expected score 10 to 5",most typical people,,1.552,,
+PHQ-9,RS,power,"drop 7, true change in expected score 10 to 2",most typical people,,68.261,,
+PHQ-9,RS,power,"drop 8, true change in expected score 10 to 2",most typical people,,56.115,,
+PHQ-9,RS,power,"drop 9, true change in expected score 10 to 2",most typical people,,43.419,,
+PHQ-9,RS,power,"drop 10, true change in expected score 10 to 2",most typical people,,31.418,,
+PHQ-9,RS,power,"drop 11, true change in expected score 10 to 2",most typical people,,21.146,,
+PHQ-9,RS,power,"drop 12, true change in expected score 10 to 2",most typical people,,13.176,,
+PHQ-9,RS,power,"drop 13, true change in expected score 10 to 2",most typical people,,7.570,,
+PHQ-9,RS,power,"drop 7, true change in expected score 15 to 5",most typical people,,82.818,,
+PHQ-9,RS,power,"drop 8, true change in expected score 15 to 5",most typical people,,75.304,,
+PHQ-9,RS,power,"drop 9, true change in expected score 15 to 5",most typical people,,66.250,,
+PHQ-9,RS,power,"drop 10, true change in expected score 15 to 5",most typical people,,56.054,,
+PHQ-9,RS,power,"drop 11, true change in expected score 15 to 5",most typical people,,45.343,,
+PHQ-9,RS,power,"drop 12, true change in expected score 15 to 5",most typical people,,34.860,,
+PHQ-9,RS,power,"drop 13, true change in expected score 15 to 5",most typical people,,25.325,,
+PHQ-9,RS,power,"drop 7, true change in expected score 20 to 10",most typical people,,81.306,,
+PHQ-9,RS,power,"drop 8, true change in expected score 20 to 10",most typical people,,74.067,,
+PHQ-9,RS,power,"drop 9, true change in expected score 20 to 10",most typical people,,65.513,,
+PHQ-9,RS,power,"drop 10, true change in expected score 20 to 10",most typical people,,55.974,,
+PHQ-9,RS,power,"drop 11, true change in expected score 20 to 10",most typical people,,45.957,,
+PHQ-9,RS,power,"drop 12, true change in expected score 20 to 10",most typical people,,36.070,,
+PHQ-9,RS,power,"drop 13, true change in expected score 20 to 10",most typical people,,26.917,,

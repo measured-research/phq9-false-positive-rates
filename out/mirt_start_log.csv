@@ -1,0 +1,63 @@
+model,start,points,logLik,below_best,converged,iterations,seconds,status
+A,0,61,-219594.620342965,,TRUE,357,3,finished fit
+F2,0,61,-218732.829591202,,TRUE,115,57,finished fit
+TL,0,31,-218392.884346901,,TRUE,375,39,finished fit
+BF,0,31,-217859.468820842,,TRUE,1507,206,finished fit
+RS,1,21,-217257.325152864,-0.00,TRUE,120,50,reached the best value
+RS,2,21,-217257.326400467,-0.00,TRUE,53,20,reached the best value
+RS,3,21,-217257.323847414,0.00,TRUE,116,46,reached the best value
+RS,4,21,-217257.32553984,-0.00,TRUE,78,39,reached the best value
+RS,5,21,-217257.324569187,-0.00,TRUE,115,46,reached the best value
+RS,0,31,-217249.642089234,,TRUE,60,51,finished fit
+RT,1,15,-218548.866911808,-2278.23,TRUE,241,297,stopped lower: local optimum
+RT,2,15,-216270.63446128,-0.00,TRUE,78,247,reached the best value
+RT,3,15,-216270.632796184,0.00,TRUE,98,253,reached the best value
+RT,4,15,-216270.633422357,-0.00,TRUE,95,251,reached the best value
+RT,5,15,-216270.634325548,-0.00,TRUE,84,237,reached the best value
+RT,6,15,-218548.867302504,-2278.23,TRUE,65,174,stopped lower: local optimum
+RT,0,31,-216157.972432092,,TRUE,94,2396,finished fit
+RB,1,15,-217875.586413832,-2246.66,TRUE,637,1012,stopped lower: local optimum
+RB,2,15,-215628.924755663,-0.00,TRUE,158,501,reached the best value
+RB,3,15,-215628.924272182,0.00,TRUE,169,539,reached the best value
+RB,4,15,-215628.924450085,-0.00,TRUE,160,577,reached the best value
+RB,5,15,-217875.585938743,-2246.66,TRUE,146,558,stopped lower: local optimum
+RB,0,31,-215609.251790555,,TRUE,94,2468,finished fit
+H,1,21,-217237.03778697,-0.01,TRUE,68,39,reached the best value
+H,2,21,-217237.035003694,-0.01,TRUE,77,41,reached the best value
+H,3,21,-217237.029234737,0.00,TRUE,31,15,reached the best value
+H,4,21,-217237.035175014,-0.01,TRUE,74,41,reached the best value
+H,5,21,-217237.034973056,-0.01,TRUE,71,38,reached the best value
+H,0,31,-217236.068626341,,TRUE,23,23,finished fit
+HZ,1,21,-217070.701233196,-0.00,TRUE,57,38,reached the best value
+HZ,2,21,-217070.700318881,-0.00,TRUE,98,64,reached the best value
+HZ,3,21,-217070.700252624,-0.00,TRUE,88,55,reached the best value
+HZ,4,21,-217070.699940725,0.00,TRUE,92,57,reached the best value
+HZ,5,21,-217070.701527338,-0.00,TRUE,65,41,reached the best value
+HZ,0,31,-217069.725815373,,TRUE,53,53,finished fit
+HS,1,15,-216274.17616267,-0.01,TRUE,68,272,reached the best value
+HS,2,15,-216274.177849099,-0.01,TRUE,77,292,reached the best value
+HS,3,15,-216274.174390472,-0.00,TRUE,74,272,reached the best value
+HS,4,15,-216274.170763401,0.00,TRUE,88,244,reached the best value
+HS,5,15,-216274.17228597,-0.00,TRUE,74,267,reached the best value
+HS,0,31,-216191.509783838,,TRUE,54,1826,finished fit
+MZ,1,21,-216705.772073157,-0.74,TRUE,97,51,stopped lower: local optimum
+MZ,2,21,-216705.776707898,-0.74,TRUE,946,571,stopped lower: local optimum
+MZ,3,21,-216705.036841826,0.00,TRUE,771,647,reached the best value
+MZ,4,21,-216705.784849862,-0.75,TRUE,883,547,stopped lower: local optimum
+MZ,5,21,-216705.790806366,-0.75,TRUE,181,90,stopped lower: local optimum
+MZ,6,21,-216964.865329378,-259.83,TRUE,158,143,stopped lower: local optimum
+MZ,7,21,-216705.799676744,-0.76,FALSE,700,460,stopped lower: not converged
+MZ,8,21,-216705.801973394,-0.77,FALSE,700,480,stopped lower: not converged
+MZ,9,21,-216705.792166315,-0.76,FALSE,700,444,stopped lower: not converged
+MZ,10,21,-216705.788456934,-0.75,TRUE,616,384,stopped lower: local optimum
+MZ,11,21,-216705.037085457,-0.00,TRUE,438,504,reached the best value
+MZ,12,21,-216964.86647832,-259.83,TRUE,173,172,stopped lower: local optimum
+MZ,13,21,-216964.862166052,-259.83,TRUE,227,224,stopped lower: local optimum
+MZ,14,21,-216964.863857674,-259.83,TRUE,246,229,stopped lower: local optimum
+MZ,15,21,-216705.791703648,-0.75,FALSE,700,437,stopped lower: not converged
+MZ,16,21,-216705.799444726,-0.76,FALSE,700,482,stopped lower: not converged
+MZ,17,21,-216705.037272188,-0.00,TRUE,494,499,reached the best value
+MZ,0,31,-216701.706321602,,TRUE,124,118,finished fit
+MZ,"earlier final fit, from random start 3",31,-216702.519437209,,TRUE,27,55,stopped early: second-derivative test failed; replaced by the fit below
+MZ,random start 1,31,-216701.706642653,,TRUE,823,1439,random start 1 carried to 31 points: second-derivative test passed; the values used
+MZ,Python solution,31,-216701.706391927,,TRUE,877,1455,"labeled start from the Python solution, not counted: second-derivative test passed; same solution"

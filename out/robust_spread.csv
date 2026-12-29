@@ -1,0 +1,89 @@
+model,rule,people,average,median,p90,p95,p99,p99.9,share_above_5
+A,drop 5,expected score 10 or more,11.748,12.091,12.692,12.714,12.720,12.721,98.906
+A,drop 5,all adults,3.061,1.107,9.699,11.551,12.660,12.720,25.702
+A,drop 8,expected score 10 or more,2.397,2.509,2.803,2.814,2.817,2.818,0.000
+A,drop 8,all adults,0.388,0.022,1.524,2.262,2.787,2.817,0.000
+A,drop 10,expected score 10 or more,0.607,0.639,0.753,0.757,0.759,0.759,0.000
+A,drop 10,all adults,0.079,0.001,0.307,0.548,0.747,0.759,0.000
+A,confirmed 5,expected score 10 or more,1.526,1.614,1.743,1.748,1.749,1.749,0.000
+A,confirmed 5,all adults,0.288,0.025,1.110,1.498,1.736,1.749,0.000
+F2,drop 5,expected score 10 or more,10.836,11.113,12.045,12.152,12.236,12.254,98.877
+F2,drop 5,all adults,2.755,0.944,8.842,10.550,11.946,12.226,23.352
+F2,drop 8,expected score 10 or more,1.993,2.065,2.483,2.534,2.574,2.583,0.000
+F2,drop 8,all adults,0.314,0.016,1.228,1.834,2.436,2.570,0.000
+F2,drop 10,expected score 10 or more,0.461,0.476,0.627,0.646,0.662,0.665,0.000
+F2,drop 10,all adults,0.059,0.001,0.222,0.400,0.609,0.660,0.000
+F2,confirmed 5,expected score 10 or more,1.295,1.364,1.578,1.604,1.624,1.629,0.000
+F2,confirmed 5,all adults,0.237,0.018,0.911,1.244,1.554,1.622,0.000
+TL,drop 5,expected score 10 or more,10.803,11.122,12.277,12.425,12.544,12.571,98.831
+TL,drop 5,all adults,2.661,0.848,8.618,10.492,12.146,12.530,22.397
+TL,drop 8,expected score 10 or more,1.991,2.070,2.592,2.664,2.723,2.736,0.000
+TL,drop 8,all adults,0.304,0.013,1.169,1.814,2.530,2.716,0.000
+TL,drop 10,expected score 10 or more,0.463,0.479,0.668,0.696,0.719,0.724,0.000
+TL,drop 10,all adults,0.057,0.000,0.208,0.394,0.644,0.716,0.000
+TL,confirmed 5,expected score 10 or more,1.299,1.375,1.648,1.685,1.715,1.722,0.000
+TL,confirmed 5,all adults,0.228,0.015,0.875,1.239,1.616,1.712,0.000
+BF,drop 5,expected score 10 or more,10.160,10.476,11.745,11.974,12.231,12.341,98.420
+BF,drop 5,all adults,2.513,0.782,8.210,9.909,11.575,12.194,21.220
+BF,drop 8,expected score 10 or more,1.730,1.794,2.333,2.439,2.560,2.612,0.000
+BF,drop 8,all adults,0.267,0.011,1.032,1.579,2.257,2.543,0.000
+BF,drop 10,expected score 10 or more,0.375,0.383,0.568,0.606,0.652,0.672,0.000
+BF,drop 10,all adults,0.047,0.000,0.170,0.317,0.540,0.645,0.000
+BF,confirmed 5,expected score 10 or more,1.139,1.200,1.503,1.559,1.623,1.650,0.000
+BF,confirmed 5,all adults,0.203,0.012,0.781,1.092,1.461,1.614,0.000
+RS,drop 5,expected score 10 or more,12.553,13.138,16.867,17.622,18.758,19.681,95.666
+RS,drop 5,all adults,2.876,0.680,10.023,13.106,16.534,18.552,21.418
+RS,drop 8,expected score 10 or more,3.097,3.055,5.420,5.985,6.887,7.666,15.097
+RS,drop 8,all adults,0.455,0.007,1.652,3.047,5.181,6.717,1.202
+RS,drop 10,expected score 10 or more,0.990,0.865,2.058,2.390,2.949,3.449,0.000
+RS,drop 10,all adults,0.122,0.000,0.348,0.865,1.925,2.841,0.000
+RS,confirmed 5,expected score 10 or more,1.851,1.843,3.150,3.462,3.961,4.401,0.000
+RS,confirmed 5,all adults,0.319,0.009,1.211,1.971,3.087,3.899,0.000
+RT,drop 5,expected score 10 or more,11.588,12.045,16.087,16.943,18.259,19.364,94.120
+RT,drop 5,all adults,2.549,0.535,8.882,11.997,15.749,18.045,19.182
+RT,drop 8,expected score 10 or more,2.627,2.496,4.862,5.470,6.485,7.398,8.648
+RT,drop 8,all adults,0.371,0.004,1.263,2.494,4.637,6.312,0.681
+RT,drop 10,expected score 10 or more,0.789,0.635,1.746,2.087,2.693,3.278,0.000
+RT,drop 10,all adults,0.094,0.000,0.235,0.643,1.627,2.588,0.000
+RT,confirmed 5,expected score 10 or more,1.607,1.552,2.870,3.208,3.763,4.258,0.000
+RT,confirmed 5,all adults,0.263,0.006,0.954,1.663,2.816,3.722,0.000
+RB,drop 5,expected score 10 or more,10.868,11.227,15.325,16.261,17.771,19.149,92.826
+RB,drop 5,all adults,2.390,0.477,8.377,11.294,15.007,17.562,18.214
+RB,drop 8,expected score 10 or more,2.286,2.115,4.344,4.976,6.086,7.185,4.835
+RB,drop 8,all adults,0.324,0.003,1.091,2.160,4.146,5.923,0.378
+RB,drop 10,expected score 10 or more,0.645,0.493,1.468,1.803,2.440,3.128,0.000
+RB,drop 10,all adults,0.077,0.000,0.187,0.514,1.369,2.344,0.000
+RB,confirmed 5,expected score 10 or more,1.411,1.332,2.586,2.933,3.545,4.169,0.001
+RB,confirmed 5,all adults,0.233,0.004,0.838,1.461,2.541,3.497,0.000
+H,drop 5,expected score 10 or more,12.830,12.964,16.689,17.628,19.051,20.037,98.771
+H,drop 5,all adults,2.924,0.582,10.465,13.166,16.510,18.872,22.261
+H,drop 8,expected score 10 or more,3.127,2.958,5.287,5.986,7.126,7.970,12.807
+H,drop 8,all adults,0.472,0.005,1.807,3.072,5.163,6.978,1.163
+H,drop 10,expected score 10 or more,0.976,0.822,1.978,2.377,3.011,3.302,0.000
+H,drop 10,all adults,0.125,0.000,0.392,0.870,1.901,2.915,0.000
+H,confirmed 5,expected score 10 or more,1.885,1.805,3.050,3.428,4.051,4.448,0.000
+H,confirmed 5,all adults,0.327,0.006,1.284,1.956,3.058,4.008,0.000
+HZ,drop 5,expected score 10 or more,13.480,13.653,17.154,18.026,19.348,20.255,99.300
+HZ,drop 5,all adults,3.034,0.629,10.792,13.593,16.873,19.133,22.960
+HZ,drop 8,expected score 10 or more,3.461,3.336,5.628,6.295,7.379,8.166,17.140
+HZ,drop 8,all adults,0.505,0.005,1.940,3.304,5.422,7.199,1.468
+HZ,drop 10,expected score 10 or more,1.122,0.986,2.172,2.562,3.156,3.419,0.000
+HZ,drop 10,all adults,0.138,0.000,0.436,0.971,2.048,3.052,0.000
+HZ,confirmed 5,expected score 10 or more,2.066,2.007,3.225,3.587,4.176,4.535,0.000
+HZ,confirmed 5,all adults,0.347,0.007,1.368,2.082,3.185,4.112,0.000
+HS,drop 5,expected score 10 or more,11.995,12.115,15.890,16.877,18.483,19.798,98.317
+HS,drop 5,all adults,2.576,0.431,9.249,12.156,15.738,18.377,19.798
+HS,drop 8,expected score 10 or more,2.708,2.524,4.726,5.420,6.657,7.765,7.743
+HS,drop 8,all adults,0.382,0.003,1.370,2.557,4.628,6.572,0.699
+HS,drop 10,expected score 10 or more,0.795,0.644,1.666,2.040,2.727,3.285,0.000
+HS,drop 10,all adults,0.096,0.000,0.261,0.661,1.612,2.678,0.000
+HS,confirmed 5,expected score 10 or more,1.664,1.581,2.768,3.140,3.802,4.378,0.000
+HS,confirmed 5,all adults,0.267,0.004,1.007,1.674,2.785,3.821,0.000
+MZ,drop 5,expected score 10 or more,13.256,13.179,16.891,17.878,19.321,20.231,99.698
+MZ,drop 5,all adults,2.819,0.515,10.188,12.986,16.471,19.070,21.248
+MZ,drop 8,expected score 10 or more,3.307,3.073,5.437,6.181,7.362,8.155,14.168
+MZ,drop 8,all adults,0.450,0.004,1.698,2.977,5.138,7.148,1.128
+MZ,drop 10,expected score 10 or more,1.041,0.871,2.058,2.480,3.065,3.310,0.000
+MZ,drop 10,all adults,0.119,0.000,0.355,0.828,1.883,2.970,0.000
+MZ,confirmed 5,expected score 10 or more,1.983,1.862,3.120,3.532,4.141,4.426,0.000
+MZ,confirmed 5,all adults,0.306,0.005,1.205,1.873,3.003,4.042,0.000

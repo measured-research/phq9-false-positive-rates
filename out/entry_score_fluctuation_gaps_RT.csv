@@ -1,0 +1,15 @@
+model,quantity,shift_sd,value_pct,three_seeds_or_standard_error,person
+RT,entry score a baseline: largest found,,14.3979,14.3979 14.3979 14.3979,1.370529 -3.004324 -0.663743
+RT,people with expected score 10 or more,,32794,,
+RT,confirmed 5,0,1.6042,0.0051,
+RT,drop 8,0,2.6217,0.0089,
+RT,confirmed 5,0.1,2.7006,0.0076,
+RT,drop 8,0.1,3.3890,0.0107,
+RT,confirmed 5,0.2,6.0602,0.0133,
+RT,drop 8,0.2,5.6431,0.0149,
+RT,confirmed 5,0.3,10.6413,0.0181,
+RT,drop 8,0.3,8.8974,0.0190,
+RT,baselines differ by 7 or more,0,8.9674,,
+RT,baselines differ by 7 or more,0.3 each visit,24.0002,,
+RT,"confirmed 5, baselines differ by 7 or more",0,1.8500,,
+RT,"same, third baseline averaged in",0,1.2323,,

@@ -1,0 +1,5 @@
+"model","formula","values_checked","largest_error_in_SE","root_mean_square_in_SE","log_likelihood","result"
+"H","as used",46,2.04870625697259,0.860199276200925,-214179.893707765,"recovered"
+"H","planted: second part reads trait 1",46,NA,NA,-216683.671468005,"NOT RECOVERED"
+"RS","as used",38,2.29187138204579,1.20691239926248,-217704.142957242,"recovered"
+"RS","planted: lowest threshold fixed",38,55.0640275189443,12.1372397653972,-217897.485375717,"NOT RECOVERED"

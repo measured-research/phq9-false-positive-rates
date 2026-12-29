@@ -1,0 +1,4 @@
+"model","rule","people","certified_limit_pct","largest_found_stored_pct","largest_found_R_pct","result"
+"RSL","confirmed drop 5","central 99%, expected score 10 or more",4.153,4.132,4.1324,"agree"
+"RTL","confirmed drop 5","central 99%, expected score 10 or more",4.517,4.417,4.4169,"agree"
+"RBL","confirmed drop 5","central 99%, expected score 10 or more",4.89,4.79,4.7896,"agree"

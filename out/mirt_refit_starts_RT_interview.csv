@@ -1,0 +1,5 @@
+"model","set","start","points","logLik","above_start_0","converged","iterations","seconds"
+"RT","interview",0,15,-183129.198454671,0,TRUE,42,180
+"RT","interview",1,15,-185129.732269605,-2000.53381493376,TRUE,198,440
+"RT","interview",2,15,-183129.197108434,0.00134623737540096,TRUE,80,348
+"RT","interview",3,15,-183129.196772895,0.00168177639716305,TRUE,101,354

@@ -1,0 +1,28 @@
+file,line,random_seed
+by_score_second.R,3,set.seed(78)
+change_rules.py,75,"adults(mod, 18, 61)"
+check_limits_test.R,3,set.seed(1)
+coverage_second.R,2,set.seed(505)
+enrolled_second.R,5,set.seed(616)
+first_threshold_second.R,3,set.seed(913)
+fits_second.R,3,set.seed(911)
+habits_below.py,6,"adults(mod, 18, 77)"
+habits_below.py,6,default_rng(29)
+habits_second.R,3,set.seed(4242)
+half_second.R,2,set.seed(909)
+interval_coverage.py,22,"adults(mod, 21, 71)"
+limits_second.R,3,set.seed(77)
+mirt_recovery.R,2,set.seed(2028)
+multi_resid.py,5,seed=4
+multi_second.R,20,set.seed(11)
+optimum_second.R,3,set.seed(9)
+redrawn.py,44,default_rng(8)
+reference_formulas.R,3,set.seed(20261228)
+repeated_second.R,2,set.seed(404)
+robust_second.R,3,set.seed(909)
+score_laws.py,56,seed=0
+stable_habits.py,27,"adults(mod, 18, 31)"
+stable_habits.py,27,default_rng(23)
+two_trait_checks.R,2,set.seed(11)
+two_trait_checks.R,37,set.seed(2024)
+wang.py,16,seed=31

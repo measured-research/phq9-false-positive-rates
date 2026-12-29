@@ -1,0 +1,7 @@
+"models","published_code","compared","probabilities","largest_difference","largest_difference_wrong_formula","agrees","wrong_formula_caught"
+"H","MHurdle.R, osf.io/frjm6","item probabilities",14400,3.33066907387547e-16,0.0760407815131274,TRUE,TRUE
+"MZ","MZIGRM.R, osf.io/frjm6","item probabilities",14400,4.9960036108132e-16,0.0761776940214354,TRUE,TRUE
+"H, HZ","zirt 0.1.0","item probabilities",14400,4.44089209850063e-16,0.0760407815131274,TRUE,TRUE
+"RS","MultOrdRS 0.1-4","item probabilities, fixed point included",1600,4.99999996247209e-08,0.038089633712385,TRUE,TRUE
+"RT, RB","MultOrdRS 0.1-4","same, trait replaced by trait + content factors",1600,4.99999996267147e-08,0.0468418245984758,TRUE,TRUE
+"RS","MultOrdRS 0.1-4","wrong formula: lowest threshold fixed",1600,4.99999996247209e-08,0.761419920904362,TRUE,TRUE

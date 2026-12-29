@@ -1,0 +1,124 @@
+scale,model,baseline,rule,quantity,people,value_pct,note
+PHQ-9,A,,,share of adults enrolling,all adults,8.604,
+PHQ-9,A,,,expected score below 10,enrolled,31.248,
+PHQ-9,A,fresh baseline,,fresh baseline is 0,enrolled,0.020,
+PHQ-9,A,score reused,drop 5,average,enrolled,20.048,
+PHQ-9,A,score reused,drop 5,share above 5%,enrolled,99.122,
+PHQ-9,A,score reused,drop 8,average,enrolled,4.168,
+PHQ-9,A,score reused,drop 8,share above 5%,enrolled,16.580,
+PHQ-9,A,score reused,drop 10,average,enrolled,0.917,
+PHQ-9,A,score reused,drop 10,share above 5%,enrolled,0.433,
+PHQ-9,A,score reused,drop 12,average,enrolled,0.150,
+PHQ-9,A,score reused,drop 12,share above 5%,enrolled,0.000,
+PHQ-9,A,score reused,50% reduction,average,enrolled,9.043,
+PHQ-9,A,score reused,50% reduction,share above 5%,enrolled,41.478,
+PHQ-9,A,score reused,50% reduction and drop 5,average,enrolled,9.043,
+PHQ-9,A,score reused,50% reduction and drop 5,share above 5%,enrolled,41.478,
+PHQ-9,A,fresh baseline,drop 5,average,enrolled,11.027,
+PHQ-9,A,fresh baseline,drop 5,share above 5%,enrolled,98.707,
+PHQ-9,A,fresh baseline,drop 8,average,enrolled,2.117,
+PHQ-9,A,fresh baseline,drop 8,share above 5%,enrolled,0.000,
+PHQ-9,A,fresh baseline,drop 10,average,enrolled,0.515,
+PHQ-9,A,fresh baseline,drop 10,share above 5%,enrolled,0.000,
+PHQ-9,A,fresh baseline,drop 12,average,enrolled,0.096,
+PHQ-9,A,fresh baseline,drop 12,share above 5%,enrolled,0.000,
+PHQ-9,A,fresh baseline,50% reduction,average,enrolled,3.908,
+PHQ-9,A,fresh baseline,50% reduction,share above 5%,enrolled,29.544,
+PHQ-9,A,fresh baseline,50% reduction and drop 5,average,enrolled,3.157,
+PHQ-9,A,fresh baseline,50% reduction and drop 5,share above 5%,enrolled,27.597,
+PHQ-9,A,score reused,drop 5,"limit, central 99%",chance of enrolling at least 1%,79.902,attained 79.881
+PHQ-9,A,score reused,drop 8,"limit, central 99%",chance of enrolling at least 1%,28.040,attained 28.013
+PHQ-9,A,score reused,drop 10,"limit, central 99%",chance of enrolling at least 1%,4.700,attained 4.687
+PHQ-9,A,score reused,drop 12,"limit, central 99%",chance of enrolling at least 1%,0.404,attained 0.388
+PHQ-9,A,score reused,50% reduction,"limit, central 99%",chance of enrolling at least 1%,76.271,attained 76.252
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 1%,76.271,attained 76.252
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99%",chance of enrolling at least 1%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99%",chance of enrolling at least 1%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99%",chance of enrolling at least 1%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99%",chance of enrolling at least 1%,0.156,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99%",chance of enrolling at least 1%,19.751,attained 19.733
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 1%,7.242,attained 7.221
+PHQ-9,A,score reused,drop 5,"limit, central 99%",chance of enrolling at least 10%,48.258,attained 48.222
+PHQ-9,A,score reused,drop 8,"limit, central 99%",chance of enrolling at least 10%,9.779,attained 9.762
+PHQ-9,A,score reused,drop 10,"limit, central 99%",chance of enrolling at least 10%,1.729,attained 1.723
+PHQ-9,A,score reused,drop 12,"limit, central 99%",chance of enrolling at least 10%,0.222,attained 0.210
+PHQ-9,A,score reused,50% reduction,"limit, central 99%",chance of enrolling at least 10%,39.255,attained 39.219
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 10%,39.255,attained 39.219
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99%",chance of enrolling at least 10%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99%",chance of enrolling at least 10%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99%",chance of enrolling at least 10%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99%",chance of enrolling at least 10%,0.156,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99%",chance of enrolling at least 10%,11.678,attained 11.662
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 10%,7.241,attained 7.221
+PHQ-9,A,score reused,drop 5,"limit, central 99%",chance of enrolling at least 50%,21.009,attained 20.994
+PHQ-9,A,score reused,drop 8,"limit, central 99%",chance of enrolling at least 50%,3.911,attained 3.894
+PHQ-9,A,score reused,drop 10,"limit, central 99%",chance of enrolling at least 50%,0.897,attained 0.879
+PHQ-9,A,score reused,drop 12,"limit, central 99%",chance of enrolling at least 50%,0.168,attained 0.161
+PHQ-9,A,score reused,50% reduction,"limit, central 99%",chance of enrolling at least 50%,9.561,attained 9.556
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 50%,9.561,attained 9.556
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99%",chance of enrolling at least 50%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99%",chance of enrolling at least 50%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99%",chance of enrolling at least 50%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99%",chance of enrolling at least 50%,0.156,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99%",chance of enrolling at least 50%,5.331,attained 5.327
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99%",chance of enrolling at least 50%,5.099,attained 5.095
+PHQ-9,A,score reused,drop 5,"limit, central 99.9%",chance of enrolling at least 1%,79.896,attained 79.881
+PHQ-9,A,score reused,drop 8,"limit, central 99.9%",chance of enrolling at least 1%,28.030,attained 28.013
+PHQ-9,A,score reused,drop 10,"limit, central 99.9%",chance of enrolling at least 1%,4.702,attained 4.687
+PHQ-9,A,score reused,drop 12,"limit, central 99.9%",chance of enrolling at least 1%,0.404,attained 0.388
+PHQ-9,A,score reused,50% reduction,"limit, central 99.9%",chance of enrolling at least 1%,76.267,attained 76.252
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 1%,76.267,attained 76.252
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99.9%",chance of enrolling at least 1%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99.9%",chance of enrolling at least 1%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99.9%",chance of enrolling at least 1%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99.9%",chance of enrolling at least 1%,0.157,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99.9%",chance of enrolling at least 1%,19.745,attained 19.733
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 1%,7.242,attained 7.221
+PHQ-9,A,score reused,drop 5,"limit, central 99.9%",chance of enrolling at least 10%,48.242,attained 48.222
+PHQ-9,A,score reused,drop 8,"limit, central 99.9%",chance of enrolling at least 10%,9.774,attained 9.762
+PHQ-9,A,score reused,drop 10,"limit, central 99.9%",chance of enrolling at least 10%,1.728,attained 1.723
+PHQ-9,A,score reused,drop 12,"limit, central 99.9%",chance of enrolling at least 10%,0.212,attained 0.210
+PHQ-9,A,score reused,50% reduction,"limit, central 99.9%",chance of enrolling at least 10%,39.232,attained 39.219
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 10%,39.232,attained 39.219
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99.9%",chance of enrolling at least 10%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99.9%",chance of enrolling at least 10%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99.9%",chance of enrolling at least 10%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99.9%",chance of enrolling at least 10%,0.157,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99.9%",chance of enrolling at least 10%,11.670,attained 11.662
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 10%,7.242,attained 7.221
+PHQ-9,A,score reused,drop 5,"limit, central 99.9%",chance of enrolling at least 50%,21.010,attained 20.994
+PHQ-9,A,score reused,drop 8,"limit, central 99.9%",chance of enrolling at least 50%,3.912,attained 3.894
+PHQ-9,A,score reused,drop 10,"limit, central 99.9%",chance of enrolling at least 50%,0.899,attained 0.879
+PHQ-9,A,score reused,drop 12,"limit, central 99.9%",chance of enrolling at least 50%,0.170,attained 0.161
+PHQ-9,A,score reused,50% reduction,"limit, central 99.9%",chance of enrolling at least 50%,9.565,attained 9.556
+PHQ-9,A,score reused,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 50%,9.565,attained 9.556
+PHQ-9,A,fresh baseline,drop 5,"limit, central 99.9%",chance of enrolling at least 50%,12.723,attained 12.721
+PHQ-9,A,fresh baseline,drop 8,"limit, central 99.9%",chance of enrolling at least 50%,2.820,attained 2.818
+PHQ-9,A,fresh baseline,drop 10,"limit, central 99.9%",chance of enrolling at least 50%,0.761,attained 0.759
+PHQ-9,A,fresh baseline,drop 12,"limit, central 99.9%",chance of enrolling at least 50%,0.157,attained 0.156
+PHQ-9,A,fresh baseline,50% reduction,"limit, central 99.9%",chance of enrolling at least 50%,5.333,attained 5.327
+PHQ-9,A,fresh baseline,50% reduction and drop 5,"limit, central 99.9%",chance of enrolling at least 50%,5.101,attained 5.095
+PHQ-9,A,score reused,drop 5,power,"true change in expected score 15 to 10, most typical people",56.934,
+PHQ-9,A,score reused,drop 8,power,"true change in expected score 15 to 10, most typical people",26.497,
+PHQ-9,A,score reused,drop 10,power,"true change in expected score 15 to 10, most typical people",12.135,
+PHQ-9,A,score reused,drop 12,power,"true change in expected score 15 to 10, most typical people",4.300,
+PHQ-9,A,score reused,50% reduction,power,"true change in expected score 15 to 10, most typical people",23.250,
+PHQ-9,A,score reused,50% reduction and drop 5,power,"true change in expected score 15 to 10, most typical people",23.250,
+PHQ-9,A,fresh baseline,drop 5,power,"true change in expected score 15 to 10, most typical people",55.610,
+PHQ-9,A,fresh baseline,drop 8,power,"true change in expected score 15 to 10, most typical people",25.873,
+PHQ-9,A,fresh baseline,drop 10,power,"true change in expected score 15 to 10, most typical people",11.849,
+PHQ-9,A,fresh baseline,drop 12,power,"true change in expected score 15 to 10, most typical people",4.198,
+PHQ-9,A,fresh baseline,50% reduction,power,"true change in expected score 15 to 10, most typical people",22.726,
+PHQ-9,A,fresh baseline,50% reduction and drop 5,power,"true change in expected score 15 to 10, most typical people",22.720,
+PHQ-9,A,score reused,drop 5,power,"true change in expected score 15 to 5, most typical people",95.491,
+PHQ-9,A,score reused,drop 8,power,"true change in expected score 15 to 5, most typical people",78.401,
+PHQ-9,A,score reused,drop 10,power,"true change in expected score 15 to 5, most typical people",57.703,
+PHQ-9,A,score reused,drop 12,power,"true change in expected score 15 to 5, most typical people",34.668,
+PHQ-9,A,score reused,50% reduction,power,"true change in expected score 15 to 5, most typical people",87.265,
+PHQ-9,A,score reused,50% reduction and drop 5,power,"true change in expected score 15 to 5, most typical people",87.265,
+PHQ-9,A,fresh baseline,drop 5,power,"true change in expected score 15 to 5, most typical people",94.045,
+PHQ-9,A,fresh baseline,drop 8,power,"true change in expected score 15 to 5, most typical people",76.594,
+PHQ-9,A,fresh baseline,drop 10,power,"true change in expected score 15 to 5, most typical people",56.343,
+PHQ-9,A,fresh baseline,drop 12,power,"true change in expected score 15 to 5, most typical people",33.851,
+PHQ-9,A,fresh baseline,50% reduction,power,"true change in expected score 15 to 5, most typical people",86.175,
+PHQ-9,A,fresh baseline,50% reduction and drop 5,power,"true change in expected score 15 to 5, most typical people",86.014,

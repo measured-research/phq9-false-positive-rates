@@ -1,0 +1,4 @@
+"scale","model","check","value","limit","result"
+"PHQ-9","all","held-out gain, every cycle and pair (per 1,000 people)",0.000561720088765316,0.05,"agree"
+"PHQ-9","all","its design-based standard error (per 1,000)",0.00052725432342271,0.05,"agree"
+"PHQ-9","all","pooled held-out gain and standard error (per 1,000)",0.000482244429253598,0.05,"agree"
